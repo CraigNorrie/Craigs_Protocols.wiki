@@ -19,6 +19,6 @@ This calibration sets the curve between 100% oxygen saturation and 0% oxygen sat
 ## Preparing the 100% oxygen (cal 100) solution
 
 1. Use tape to label one 100 ml bottle with “Cal 100”
-2. Fill the bottle with fresh seawater (or tap water), being sure not to cause excess turbidity when pouring the water
-a. Excess turbidity or bubbles in the water will cause the water’s oxygen level to be super-saturated (over 100% saturation)
+2. Fill the bottle with fresh seawater (or tap water), being sure not to cause excess turbidity when pouring the water<br>
+          a. Excess turbidity or bubbles in the water will cause the water’s oxygen level to be super-saturated (over 100% saturation)
 3. Leave the bottle open overnight, and water will equilibrate to 100%
