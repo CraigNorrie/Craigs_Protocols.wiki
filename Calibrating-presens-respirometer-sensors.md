@@ -49,6 +49,8 @@ _**The water becomes oxygen-free due to a chemical reaction of oxygen with Na2SO
     b. Assign these sensors to the previously created calibration measurement (step 3c)<br>
     c. Click "calibrate" at the top of the management tab
 6. Carefully place the temperature and oxygen sensors that you are calibrating into the “Cal 0” solution, with the oxygen sensor at a 90° angle to the bottom of the bottle
+<img src="(https://github.com/CraigNorrie/Wiki/assets/42049924/7bdf3869-5db2-48c8-b8d8-a144fccca1d4" width=50% height=50%>
+
 ![90 degree calibration image presens](https://github.com/CraigNorrie/Wiki/assets/42049924/7bdf3869-5db2-48c8-b8d8-a144fccca1d4) width=50% height=50%
 
 
