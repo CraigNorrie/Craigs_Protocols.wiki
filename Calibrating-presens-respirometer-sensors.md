@@ -1,7 +1,8 @@
 # Calibration of Presens Sensors (DP-PSt7-10-L2.5-ST10-YOP)
 Written by Lindsay Alma--June 2017 <br>
 Updated Craig Norrie July 2023 <br>
-**Calibration needs to be performed at least once a week**
+<br>
+**Calibration needs to be performed at least once a week**<br>
 This calibration sets the curve between 100% oxygen saturation and 0% oxygen saturation
 
 ## Supplies
