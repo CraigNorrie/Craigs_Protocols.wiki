@@ -33,4 +33,4 @@ This calibration sets the curve between 100% oxygen saturation and 0% oxygen sat
 6. Add 100 µl of Cobalt Standard for ICP
 7. Close the bottle tightly, and gently shake it until all the salt dissolves<br>
 <br>
-_**The water becomes oxygen-free due to a chemical reaction of oxygen with Na2SO3. Cobalt is used as catalyst to accelerate and complete the reaction of sulfite with oxygen. **_
+**The water becomes oxygen-free due to a chemical reaction of oxygen with Na2SO3. Cobalt is used as catalyst to accelerate and complete the reaction of sulfite with oxygen. **
