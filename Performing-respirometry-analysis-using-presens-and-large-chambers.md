@@ -25,3 +25,21 @@ Updated by Craig Norrie 6th July 2023 <br>
 
 ## Loading the chambers and inserting probes
 
+1. Ensure each chamber does not have any flaws, and the O-ring in the twist top is lightly greased
+2. Place both temperature and oxygen probes in the chamber about 2 inches below the top of the chamber, and tightened the gland seal nut
+3. Make sure the oxygen probe is in good shape and NEVER bend it or touch the tip, as it will ruin its optical function
+4. Place the PreSens box and computer safely outside the line of accidental splashing, and ensure drip loops in all wires
+5. Submerge the respiration chamber in a tank with the water you are using for this experiment <br>
+             a) Ensure that there are no air bubbles (even small ones) present in or on the chambers
+
+5.	Have your test organisms in a holding tank within reaching distance of your set-up
+6.	Place a spinning magnetic bar into the bottom of each chamber lid
+7.	Hold the cup part of the chamber upside-down, and place the organism inside
+8.	Hold the lid with the spinning rod in the other hand
+9.	Submerge both lid and cup with organism into your treatment water
+10.	While submerged, Inverse the cup, allowing the organism to fall onto the lid platform, and seal the chamber underwater
+11.	Remove the chamber from the water, ensuring there are no air bubbles in the chamber and that the lid is not cross threaded
+12.	If there are air bubbles, you may be able to get them out by re-submerging the sealed chamber
+13.	Place the chamber on the magnetic table and make sure the magnet is spinning
+14.	Ensure that all of the magnetic bars are spinning, to create a current in the chambers, if they are stuck on the sides, gently pick up the chamber and nudge the bar into place (being careful not to create air bubbles while handling the chambers)
+15.	Repeat steps 1-12 for all 8 chambers
