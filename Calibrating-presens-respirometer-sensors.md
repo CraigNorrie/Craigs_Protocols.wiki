@@ -48,9 +48,20 @@ _**The water becomes oxygen-free due to a chemical reaction of oxygen with Na2SO
     a. Using the “Ctrl” button on your computer, highlight the sensors you want to calibrate <br>
     b. Assign these sensors to the previously created calibration measurement (step 3c)<br>
     c. Click "calibrate" at the top of the management tab
-6. Carefully place the temperature and oxygen sensors that you are calibrating into the “Cal 0” solution, with the oxygen sensor at a 90° angle to the bottom of the bottle
-<img src="(https://github.com/CraigNorrie/Wiki/assets/42049924/7bdf3869-5db2-48c8-b8d8-a144fccca1d4" width=50% height=50%>
+6. Carefully place the temperature and oxygen sensors that you are calibrating into the “Cal 0” solution, with the oxygen sensor at a 90° angle to the bottom of the bottle <br>
+     a. If you are calibrating more than 1 sensor at once, make sure the optical wires on the oxygen sensors are not crossing, as they will cause interference to each other
+!<img src="(https://github.com/CraigNorrie/Wiki/assets/42049924/7bdf3869-5db2-48c8-b8d8-a144fccca1d4" width=50% height=50%>
+7. Wait 2-6 minutes, until the temperature and phase values have stabilized
+8. Press the “Apply” button beneath the cal 0 column
+9. Remove the sensors from the cal 0 solution and rinse them thoroughly with DI water
+10. Place the sensors in the same fashion into the cal 100 solution
+11. Wait for the temperature and phase values to stabilize
+12. Press the “apply” button beneath the cal second column
+13. Repeat this process for all sensors
+14. Press “save” on the calibration menu
+15. Thoroughly rinse the sensors with DI water, replace the caps, and store the sensors properly <br>
+<br>
+**To verify proper calibration, go to the “live view” tab and place the sensors in the cal 0 solution--oxygen levels should stabilize to 0± 1% within 1 minute. Rinse sensors in DI water, and place them into the cal 100 solution--oxygen levels should stabilize to 100± 2% within 2-6 minutes.
 
-![90 degree calibration image presens](https://github.com/CraigNorrie/Wiki/assets/42049924/7bdf3869-5db2-48c8-b8d8-a144fccca1d4) width=50% height=50%
 
 
