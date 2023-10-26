@@ -12,12 +12,10 @@ Updated by Craig Norrie 6th July 2023 <br>
 
 ### Preparing software for respiration tests
 1. Open presens measurement studio 
-2. Go to the measurements tab and create a channel for this run by clicking “New: Name this using the format “experimentname_date_runletter” e.g. Juneoysters_07072023_a. (first run of the day is a, second is b and so on.)<br>
-<br>
+2. Go to the measurements tab and create a channel for this run by clicking “New: Name this using the format “experimentname_date_runletter” e.g. Juneoysters_07072023_a. (first run of the day is a, second is b and so on.)
 ![image](https://github.com/CraigNorrie/Wiki/assets/42049924/b749217e-8e4b-4dc4-9cc2-a84e33c04385)
-<br>
-3. Go to the management tab and use the ctrl or shift key to highlight all channels you will be using. <br>
-![image](https://github.com/CraigNorrie/Wiki/assets/42049924/3b1363fa-fb4c-406b-a2f5-006d938afcb1)<br>
+3. Go to the management tab and use the ctrl or shift key to highlight all channels you will be using. 
+![image](https://github.com/CraigNorrie/Wiki/assets/42049924/3b1363fa-fb4c-406b-a2f5-006d938afcb1)
 4. Using the measurement drop down menu assign these to the measurement that you created in step 2
 5. Go to the “Live View” tab—all 8 channels should be highlighted in blue
 6. Go to planned end (at the top) and click set. 
