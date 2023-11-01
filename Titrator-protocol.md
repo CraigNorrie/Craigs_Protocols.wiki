@@ -100,7 +100,12 @@ c. Save these files. <br>
 12. Tun off the titrator.
 13. Cap the HCl amber bottle.
 
+# Update data repositories
+ To be added
+
 # pH Probe Storage Procedures
-•	Temporary (No longer than a week) - can stay in the Rondolino in pH 4.0 Buffer
-•	Medium-term (No longer than a month) - move to the pH probe holder on the titrator, close gray cap
-•	Long-term (Longer than a month) - move to the pH probe holder on the titrator and place clear cap over the end containing KCl, close gray cap
+•	Temporary (No longer than a week) - can stay in the Rondolino in pH 4.0 Buffer<Br>
+•	Medium-term (No longer than a month) - move to the pH probe holder on the titrator, close gray cap<Br>
+•	Long-term (Longer than a month) - move to the pH probe holder on the titrator and place clear cap over the end containing KCl, close gray cap<Br>
+
+#Replacing titrant bottles
