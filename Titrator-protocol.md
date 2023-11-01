@@ -1,4 +1,4 @@
-Protocol to use the Mettler Toledo T5 titrator in UW Padillo Gamino Lab
+Protocol to use the Mettler Toledo T5 titrator in UW Padilla Gamino Lab
 
 # Daily startup procedures 
 ## Check reagents
