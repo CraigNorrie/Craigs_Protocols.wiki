@@ -47,5 +47,18 @@ a. Check the variation in the pH buffers This should be less than 0.3, if it is 
 a. Save this file in the folder with todays date (yyyymmdd)
 9. Open the results details section for the calibration and paste the information with slope and zero point into the "pHCalibration.csv" file in the alkalinity data folder
 ![image](https://github.com/CraigNorrie/Wiki/assets/42049924/a85e9d2f-11b7-4796-8fb3-fcb08815b4ef)
-10. Go to the "measured values" section, record the e values for each pH buffer on the "pHCalibration.csv" file
+10. Go to the "measured values" section, record the e values for each pH buffer on the "pHCalibration.csv" file. You might have to click on the arrow to the right to expand the section to choose each result.
 11. Record the measured temperature of the buffers during the calibration.
+
+## Measure CRMs
+This is to ensure precision of the titrations <Br>
+_**CAUTION:**_ CRMs are poisoned with mercury (II) chloride (<1%) and should be handled with care! Wear gloves. No food and drink in lab
+
+1. Open LabX. Under the methods tab, single-click “Titration” and click “Start task” at the top of the screen. Select T5 (our titrator)
+2. Take the sample cups ‘Junk Seawater’, ‘CRM 1’, and ‘CRM 2’ and a serological pipette and pipettor to the scale
+3. Enter the number of samples you wish to run (3 samples – 1 junk and 2 CRMs).
+4. Type the sample names into the spaces in labx (“JUNK”, “CRM1”, and “CRM2”.
+5. Add between 59-61 g of seawater into the ‘Junk Seawater’ cup. This is a backup in case any bubbles were missed during titrator preparation. Record the mass. This does not need to be perfectly accurate
+6. For each sample, record the batch number of the CRM. Carefully pipette between 59-61 g of CRM into each CRM cup. Record the masses in LabX.
+4. Place the ‘Junk Seawater’ sample in position 1, and ‘CRM 1’ and ‘CRM 2’ in positions 2 and 3 respectively.
+5. Click ok on the task editor to start the titratration
