@@ -80,4 +80,27 @@ c. Enter salinity values that match the batch number on the CRM bottle. Salinity
 _**IMPORTANT**_: If CRM is running low, please submit a purchase request for more, as there is significant lead time for receiving new orders.
 
 # Run water samples
+You can run up to 17 water samples at a time. You should run two replicates from each tank or sample to ensure technical replication.
+
 1. If you have not done a calibration today open the "pHCalibration.csv", update the date to todays date (_yyyymmdd_) and copy the values from the last time the calibration was performed
+2. Click on analysis, then method on the LabX main page. Click "TITRATION" and click "Start" then "T5"
+3. Enter the number of samples you are analysing (don't forget to add one for the "junk" water)
+4. Enter the sample names for each of these samples
+5. Add 59-61 g of water sample to clean, dry sample cups and place in sequential positions, recording the mass as you go. <Br>
+ - Ensure your water sample was collected at the same time the discrete measurements of salinity (and pH in parametrising carbonate system) were taken (link to dickson?)
+6. Once the titration of all samples is completed open the data tab in labX, then Results sets to the left. Select Last 24 hours, and click on the "Titration" run that was just completed and select Export result set > Titration. Then select Export result set > Mass. Data will be exported to the alkalinity_data folder. Click to this folder, then move the two files to the folder with todays date you created earlier (_yyyymmdd_).
+7. Create a new salinity file within todays folder (named “Salinity_[todays date].csv”) <br>
+a. Create two columns titled “SampleID” and “salinity”<br>
+b. Copy the sample names from the "Mass" csv a into the SampleID column <br>
+c. Save these files. <br>
+8. Open the R script **NAME AN LINK** update the date to todays date and ensure that the titrant batch constants are correct **DETAIL**
+9. Run the whole script. An output file called “TA_Output_YYYYMMDD.csv” will be created in today’s folder. Move all these files to a run number folder for todays date  e.g. "Run 1"
+10. Discard samples (anything with HgCl or HCl needs to go in the “Hazardous Waste” container underneath the titrator), rinse cups and invert on a drying rack for later use. If a cup had HgCl in it, also discard the first rinse in the “Hazardous Waste” container.
+11. Place the HCl drip cup at position 0 to catch any drips from the titrator tube. Lower the sample changer to a sample cup. Store the pH probe based on time until next titrator use.
+12. Tun off the titrator.
+13. Cap the HCl amber bottle.
+
+# pH Probe Storage Procedures
+•	Temporary (No longer than a week) - can stay in the Rondolino in pH 4.0 Buffer
+•	Medium-term (No longer than a month) - move to the pH probe holder on the titrator, close gray cap
+•	Long-term (Longer than a month) - move to the pH probe holder on the titrator and place clear cap over the end containing KCl, close gray cap
