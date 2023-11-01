@@ -1,7 +1,6 @@
 # Standard Operating Protocol
 ## Obtaining pH measurements using a pHyter handheld spectrophotometer. 
-## Ocean Acidifcation Lab - Northwest Fisheries Science Center
-### Nick Chang - Last edited 10/10/2023
+### Created by Nick Chang - Last edited 10/10/2023
 
 ## Required Materials
 * pHyter device
