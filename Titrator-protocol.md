@@ -79,4 +79,5 @@ c. Enter salinity values that match the batch number on the CRM bottle. Salinity
 10. If all good, create a folder within todays date titled CRM and place all the CRM data into this folder
 _**IMPORTANT**_: If CRM is running low, please submit a purchase request for more, as there is significant lead time for receiving new orders.
 
- 
+# Run water samples
+1. If you have not done a calibration today open the "pHCalibration.csv", update the date to todays date (_yyyymmdd_) and copy the values from the last time the calibration was performed
