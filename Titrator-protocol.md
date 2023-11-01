@@ -59,6 +59,24 @@ _**CAUTION:**_ CRMs are poisoned with mercury (II) chloride (<1%) and should be 
 3. Enter the number of samples you wish to run (3 samples – 1 junk and 2 CRMs).
 4. Type the sample names into the spaces in labx (“JUNK”, “CRM1”, and “CRM2”.
 5. Add between 59-61 g of seawater into the ‘Junk Seawater’ cup. This is a backup in case any bubbles were missed during titrator preparation. Record the mass. This does not need to be perfectly accurate
-6. For each sample, record the batch number of the CRM. Carefully pipette between 59-61 g of CRM into each CRM cup. Record the masses in LabX.
+6. For each sample, record the batch number of the CRM. Carefully pipette between 59-61 g of CRM into each CRM cup. Record the masses in LabX. In hot weather try and do this relatively quickly to avoid evaporation impacting the weights. 
 4. Place the ‘Junk Seawater’ sample in position 1, and ‘CRM 1’ and ‘CRM 2’ in positions 2 and 3 respectively.
 5. Click ok on the task editor to start the titratration
+
+## Process the results 
+1. Once titration has completed open the data tab, then Results sets to the left. Select Last 24 hours, and click on the "Titration" run that was just completed and select Export result set > Titration. Then select Export result set > Mass. Data will be exported to the alkalinity_data folder. Click to this folder, then move the two files to the folder with todays date you created earlier (_yyyymmdd_).
+2. Once the titration of all samples is completed, the output files will be saved onto the alkalinity data folder as "Silbiger TA (EP)r1” followed by today’s date. Copy these files into today’s date folder.
+3. Dispose of the CRM samples in the toxic waste container. Rinse with DI water and discard into the toxic waste container again to ensure no mercuric acid goes down the drain.
+4. Open the "Mass" csv from todays date.
+5. Create a new salinity file within todays folder (named “Salinity_[todays date].csv”) <br>
+a. Create two columns titled “SampleID” and “salinity”<br>
+b. Copy the sample names from the "Mass" csv a into the SampleID column <br>
+c. Enter salinity values that match the batch number on the CRM bottle. Salinity values can be found [here](https://www.nodc.noaa.gov/ocads/oceans/Dickson_CRM/batches.html). Assume 29.0 for junk sample
+6. Open the R script **NAME AN LINK** update the date to todays date and ensure that the titrant batch constants are correct **DETAIL**
+7. Run the whole script. An output file called “TA_Output_YYYYMMDD.csv” will be created in today’s folder
+8. Open the “TA_Output_YYYYMMDD_CRM.csv” and enter the Batch number and alkalinity value of the batch in a new line. Make two rows for the “CRM 1 Error” and “CRM 2 Error”. The CRM values can also be found [here](https://www.nodc.noaa.gov/ocads/oceans/Dickson_CRM/batches.html)with the salinity data
+9 Calculate error. Error = (CRM Alkalinity - Batch alkalinity)/Batch alkalinity*100. An error of 1% or less is acceptable. If the error is above 1%, the pH calibration and/or the CRM measurements must be redone.
+10. If all good, create a folder within todays date titled CRM and place all the CRM data into this folder
+_**IMPORTANT**_: If CRM is running low, please submit a purchase request for more, as there is significant lead time for receiving new orders.
+
+ 
