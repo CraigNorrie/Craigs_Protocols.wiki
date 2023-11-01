@@ -33,6 +33,7 @@ _Tip_: if no rotation occurs, check the wire connections at the back of the Rond
 
 # Calibrate the pH probe and Measure CRMs (CO2 Reference Materials) - Do this once a week at least
 
+## Perform calibration
 1. Place an empty sample cup at position 0. 
 2. Place each buffer in cups and place the cups in positions 1 (pH 7.0), 2 (pH 4.0), and 3 (pH 10.0) of the sample changer. We need 40-60mLs and it can be very inexact. _**The order of the buffers is critical!**_
 3. Carefully open the small gray cap on the pH probe, add KCl if needed; the liquid inside the pH probe should be within or above the frosted glass portion.
@@ -44,4 +45,7 @@ a. Check the variation in the pH buffers This should be less than 0.3, if it is 
 7. Click on "Result Sets" > "from the Last 24 hours" (also in the "DATA" tab).
 8. Double click the pH calibration results and select the Raw Data tab. Select Print Data Tab then Export To; choose PDF.
 a. Save this file in the folder with todays date (yyyymmdd)
-
+9. Open the results details section for the calibration and paste the information with slope and zero point into the "pHCalibration.csv" file in the alkalinity data folder
+![image](https://github.com/CraigNorrie/Wiki/assets/42049924/a85e9d2f-11b7-4796-8fb3-fcb08815b4ef)
+10. Go to the "measured values" section, record the e values for each pH buffer on the "pHCalibration.csv" file
+11. Record the measured temperature of the buffers during the calibration.
