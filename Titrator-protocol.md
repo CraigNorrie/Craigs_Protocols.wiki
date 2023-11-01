@@ -7,6 +7,7 @@ Protocol to use the Mettler Toledo T5 titrator in UW Padillo Gamino Lab
 3. Swirl the HCL amber bottle to mix the acid with any droplets that may have condensed onto the glass.
 4. Check the hose in the HCL amber bottle to ensure it reaches the bottom of the bottle.
 5. Uncap the HCL bottle. Remember to re-cap it at the end of the day!! <Br>
+6. Create a folder with todays date in the alkalinity folder (_yyyymmdd_)
 
 _**IMPORTANT**_: If the volume of HCl is below the halfway mark, please submit a purchase request for more acid, as there is significant lead time for receiving new orders of HCl.
 
@@ -17,5 +18,30 @@ _**IMPORTANT**_: If the volume of HCl is below the halfway mark, please submit a
 3. Turn the Rondolino on (switch on rear, lower right). It will perform a brief system check, where the probes will raise, and the carousel will rotate, before returning the probes and carousel to their original positions.
 4. Press “ok” on the touchscreen module for every probe/instrument detected.
 5. If a sample cup is not already present, press the left blue button on top of the Rondolino (rotates carousel 180˚) and place an empty cup for HCL at position 0. Rotate the carousel back to position 0. <Br>
-Tip: if no rotation occurs, check the wire connections at the back of the Rondolino.
+_Tip_: if no rotation occurs, check the wire connections at the back of the Rondolino.
+
+### Prepare the Titrator
+1. Examine all red tubing for bubbles. Any bubbles must be removed to ensure accurate volume measurements during titrations.
+2. Use a Kimwipe to wipe off the water rinse tube
+3. Add cups to positions 1 and 2. 
+4. On labX start the method titled BURETTE RINSE. This will do three cycles of pushing hcl through the titrator. (or, On the titrator touchscreen, select Manual > Burette Rinse, accept the defaults and push START.)
+5. Agitate the tubing by flicking or lightly tapping areas with bubbles to aid their expulsion. Use cellphone flashlight behind the tubing to check for bubbles.
+6. At the end of the cycle, the cup in position 1 should have pure HCl and the cup in position 2 should have pure DI water. 
+7. Press Manual > Sample Changer > Move to position > 1 on the touchscreen to raise the sample changer head. Dump the HCl back into the bottle. Wipe down the titration head with a kimwipe (this is important to get water off it before it starts filling another hcl cup).
+8. Repeat steps 1-3 until all bubbles are purged.
+9. Rinse the acid cup with DI water and leave inverted on drying rack above sink when finished.
+
+# Calibrate the pH probe and Measure CRMs (CO2 Reference Materials) - Do this once a week at least
+
+1. Place an empty sample cup at position 0. 
+2. Place each buffer in cups and place the cups in positions 1 (pH 7.0), 2 (pH 4.0), and 3 (pH 10.0) of the sample changer. We need 40-60mLs and it can be very inexact. _**The order of the buffers is critical!**_
+3. Carefully open the small gray cap on the pH probe, add KCl if needed; the liquid inside the pH probe should be within or above the frosted glass portion.
+4. Insert the probe behind the Temperature Sensor and either across from, or in front of the acid line. Open the gray cap on the side of pH probe. _The stirrer stirs clockwise, so in order to get accurate readings, the acid line should not be directly behind the pH probe_.
+5. On the LabX main page, click on analysis (bottom left of the screen) and method (top left of screen). Select the calibration method (pH Cal) and click on the green start button at the top of the screen.
+6. On the LABX main page, top left - click on the Work Bench to see the sample being measured - this is the same information as is shown on titrator touch screen. 
+7. When calibration is completed on the LABX mainscreen open the "DATA" tab and click on results
+a. Check the variation in the pH buffers This should be less than 0.3, if it is greater than this repeat with new pH buffers.
+7. Click on "Result Sets" > "from the Last 24 hours" (also in the "DATA" tab).
+8. Double click the pH calibration results and select the Raw Data tab. Select Print Data Tab then Export To; choose PDF.
+a. Save this file in the folder with todays date (yyyymmdd)
 
