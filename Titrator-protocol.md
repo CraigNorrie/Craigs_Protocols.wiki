@@ -101,11 +101,14 @@ c. Save these files. <br>
 13. Cap the HCl amber bottle.
 
 # Update data repositories
- To be added
+1. Open github desktop
+2. Make sure that the correct repository is selected ("alkalinity_data")
+3. Add a comment describing what you did (usually "updated titration") and click the blue "commit to main" button
+4. Click on push origin at in the top grey bar
 
 # pH Probe Storage Procedures
 •	Temporary (No longer than a week) - can stay in the Rondolino in pH 4.0 Buffer<Br>
 •	Medium-term (No longer than a month) - move to the pH probe holder on the titrator, close gray cap<Br>
 •	Long-term (Longer than a month) - move to the pH probe holder on the titrator and place clear cap over the end containing KCl, close gray cap<Br>
 
-#Replacing titrant bottles
+# Replacing titrant bottles
