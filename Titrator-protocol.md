@@ -112,3 +112,7 @@ c. Save these files. <br>
 •	Long-term (Longer than a month) - move to the pH probe holder on the titrator and place clear cap over the end containing KCl, close gray cap<Br>
 
 # Replacing titrant bottles
+
+Update the constants in the R code
+![image](https://github.com/CraigNorrie/Craigs_Protocols/assets/42049924/4b2b08b2-6f8f-4658-8c61-388ffe0632ae)
+
