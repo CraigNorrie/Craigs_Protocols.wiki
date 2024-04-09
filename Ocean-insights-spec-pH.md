@@ -14,4 +14,4 @@ c. The water bath in the JPG lab fits about 6 cuvettes<Br>
 a. If analysing more than 6 samples after analysing the first cuvette refill with next sample and allow this to warm while doing the others. 
 # Set up oceanview software
 The programme will open showing the spectrum intensity over all wavelengths
-5. Ensure the spectrum is in range and is not flat. This should already be the case, but if it isn't it can be adjusted by moving the dial on the attenuator. 
+5. Ensure the spectrum is in range and is not flat. This should already be the case, but if it isn't it can be adjusted by moving the dial on the attenuator. The spectrum should look like the image below. 
