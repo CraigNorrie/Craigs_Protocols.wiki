@@ -26,13 +26,13 @@ Updated by Craig Norrie 6th July 2023 <br>
 ## Prepare a log file to store respirometry information
 This will allow the data to be processed using the code in [this repository](https://github.com/CraigNorrie/Respiromerty_code)
 1. Create a new spreadsheet with the following information. A template can be [found here](https://github.com/CraigNorrie/Respiromerty_code/blob/main/Resplog_Template_CSV.csv)
-> Date
-> Time
-> Probe (probe/channel number on the respirometer)
-> Dry mass
-> Run (the run number for that particular date - Start the first run of the day with a, see naming convention in step 2 in previous section)
-> Respirometry number (the overall run number for each particular experiment. i.e. the 4th run of a particular experiment will be run 4, even if it is the first one on a particular day)
-> Notes
+> Date<br>
+> Time<br>
+> Probe (probe/channel number on the respirometer)<br>
+> Dry mass<br>
+> Run (the run number for that particular date - Start the first run of the day with a, see naming convention in step 2 in previous section)<br>
+> Respirometry number (the overall run number for each particular experiment. i.e. the 4th run of a particular experiment will be run 4, even if it is the first one on a particular day)<br>
+> Notes<br>
 
 ## Loading the chambers and inserting probes
 
