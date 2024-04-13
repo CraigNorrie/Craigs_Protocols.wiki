@@ -117,5 +117,7 @@ c. Save these files. <br>
 # Replacing titrant bottles
 
 Update the constants in the R code
-![image](https://github.com/CraigNorrie/Craigs_Protocols/assets/42049924/4b2b08b2-6f8f-4658-8c61-388ffe0632ae)
+![image](https://github.com/CraigNorrie/Craigs_Protocols/assets/42049924/4b2b08b2-6f8f-4658-8c61-388ffe0632ae)<Br>
+
+*To do - create a csv file with updates for every batch of titrant used. 
 
