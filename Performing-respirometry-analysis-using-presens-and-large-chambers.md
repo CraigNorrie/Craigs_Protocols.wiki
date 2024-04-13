@@ -33,6 +33,7 @@ This will allow the data to be processed using the code in [this repository](htt
 > Run (the run number for that particular date - Start the first run of the day with a, see naming convention in step 2 in previous section)<br>
 > Respirometry number (the overall run number for each particular experiment. i.e. the 4th run of a particular experiment will be run 4, even if it is the first one on a particular day)<br>
 > Notes<br>
+> Any other relevent information for your research question<br>
 
 ## Loading the chambers and inserting probes
 
