@@ -23,6 +23,17 @@ Updated by Craig Norrie 6th July 2023 <br>
 ![image](https://github.com/CraigNorrie/Wiki/assets/42049924/e1e294e9-cbfe-4858-817f-06672877af68)<br>
 8. When your water is at the right parameters, all your chambers are loaded with organisms, your sensors are calibrated, magnetic bars are spinning, and sensors are inserted into chambers press “Start” [see the rest of this protocol below to learn how to load your chambers] 
 
+## Prepare a log file to store respirometry information
+This will allow the data to be processed using the code in [this repository](https://github.com/CraigNorrie/Respiromerty_code)
+1. Create a new spreadsheet with the following information. A template can be [found here](https://github.com/CraigNorrie/Respiromerty_code/blob/main/Resplog_Template_CSV.csv)
+> Date
+> Time
+> Probe (probe/channel number on the respirometer)
+> Dry mass
+> Run (the run number for that particular date - Start the first run of the day with a, see naming convention in step 2 in previous section)
+> Respirometry number (the overall run number for each particular experiment. i.e. the 4th run of a particular experiment will be run 4, even if it is the first one on a particular day)
+> Notes
+
 ## Loading the chambers and inserting probes
 
 1. Ensure each chamber does not have any flaws, and the O-ring in the twist top is lightly greased
@@ -43,3 +54,5 @@ Updated by Craig Norrie 6th July 2023 <br>
 13.	Place the chamber on the magnetic table and make sure the magnet is spinning
 14.	Ensure that all of the magnetic bars are spinning, to create a current in the chambers, if they are stuck on the sides, gently pick up the chamber and nudge the bar into place (being careful not to create air bubbles while handling the chambers)
 15.	Repeat steps 1-12 for all 8 chambers
+
+## Processing the data
