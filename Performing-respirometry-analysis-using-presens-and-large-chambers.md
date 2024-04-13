@@ -56,3 +56,5 @@ This will allow the data to be processed using the code in [this repository](htt
 15.	Repeat steps 1-12 for all 8 chambers
 
 ## Processing the data
+
+Code for processing respirometry data can be [found here](https://github.com/CraigNorrie/Respiromerty_code/tree/main)
