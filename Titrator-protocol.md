@@ -31,40 +31,26 @@ _Tip_: if no rotation occurs, check the wire connections at the back of the Rond
 8. Repeat steps 1-3 until all bubbles are purged.
 9. Rinse the acid cup with DI water and leave inverted on drying rack above sink when finished.
 
-# Calibrate the pH probe and Measure CRMs (CO2 Reference Materials) - Do this once a week at least
-
-## Perform calibration
-1. Place an empty sample cup at position 0. 
-2. Place each buffer in cups and place the cups in positions 1 (pH 7.0), 2 (pH 4.0), and 3 (pH 10.0) of the sample changer. We need 40-60mLs and it can be very inexact. _**The order of the buffers is critical!**_
-3. Carefully open the small gray cap on the pH probe, add KCl if needed; the liquid inside the pH probe should be within or above the frosted glass portion.
-4. Insert the probe behind the Temperature Sensor and either across from, or in front of the acid line. Open the gray cap on the side of pH probe. _The stirrer stirs clockwise, so in order to get accurate readings, the acid line should not be directly behind the pH probe_.
-5. On the LabX main page, click on analysis (bottom left of the screen) and method (top left of screen). Select the calibration method (pH Cal) and click on the green start button at the top of the screen.
-6. On the LABX main page, top left - click on the Work Bench to see the sample being measured - this is the same information as is shown on titrator touch screen. 
-7. When calibration is completed on the LABX mainscreen open the "DATA" tab and click on results
-a. Check the variation in the pH buffers This should be less than 0.3, if it is greater than this repeat with new pH buffers.
-7. Click on "Result Sets" > "from the Last 24 hours" (also in the "DATA" tab).
-8. Double click the pH calibration results and select the Raw Data tab. Select Print Data Tab then Export To; choose PDF.
-a. Save this file in the folder with todays date (yyyymmdd)
-9. Open the results details section for the calibration and paste the information with slope and zero point into the "pHCalibration.csv" file in the alkalinity data folder
-![image](https://github.com/CraigNorrie/Wiki/assets/42049924/a85e9d2f-11b7-4796-8fb3-fcb08815b4ef)
-10. Go to the "measured values" section, record the e values for each pH buffer on the "pHCalibration.csv" file. You might have to click on the arrow to the right to expand the section to choose each result.
-11. Record the measured temperature of the buffers during the calibration.
+# Measure CRMs (CO2 Reference Materials) and Calibrate the pH probe if nescasary - Do this once a week at least
 
 ## Measure CRMs
 This is to ensure precision of the titrations <Br>
 _**CAUTION:**_ CRMs are poisoned with mercury (II) chloride (<1%) and should be handled with care! Wear gloves. No food and drink in lab
 
 1. Open LabX. Under the methods tab, single-click “Titration” and click “Start task” at the top of the screen. Select T5 (our titrator)
-2. Take the sample cups ‘Junk Seawater’, ‘CRM 1’, and ‘CRM 2’ and a serological pipette and pipettor to the scale
-3. Enter the number of samples you wish to run (3 samples – 1 junk and 2 CRMs).
-4. Type the sample names into the spaces in labx (“JUNK”, “CRM1”, and “CRM2”.
-5. Add between 59-61 g of seawater into the ‘Junk Seawater’ cup. This is a backup in case any bubbles were missed during titrator preparation. Record the mass. This does not need to be perfectly accurate
-6. For each sample, record the batch number of the CRM. Carefully pipette between 59-61 g of CRM into each CRM cup. Record the masses in LabX. In hot weather try and do this relatively quickly to avoid evaporation impacting the weights. 
-4. Place the ‘Junk Seawater’ sample in position 1, and ‘CRM 1’ and ‘CRM 2’ in positions 2 and 3 respectively.
-5. Click ok on the task editor to start the titratration
+2. Carefully open the small gray cap on the pH probe, add KCl if needed; the liquid inside the pH probe should be within or above the frosted glass portion.
+3. Insert the probe behind the Temperature Sensor and either across from, or in front of the acid line. Open the gray cap on the side of pH probe. _The stirrer stirs clockwise, so in order to get accurate readings, the acid line should not be directly behind the pH probe_.
+4. Take the sample cups ‘Junk Seawater’, ‘CRM 1’, and ‘CRM 2’ and a serological pipette and pipettor to the scale
+5. Enter the number of samples you wish to run (3 samples – 1 junk and 2 CRMs).
+6. Type the sample names into the spaces in labx (“JUNK”, “CRM1”, and “CRM2”.
+7. Add between 59-61 g of seawater into the ‘Junk Seawater’ cup. This is a backup in case any bubbles were missed during titrator preparation. Record the mass. This does not need to be perfectly accurate
+8. For each sample, record the batch number of the CRM. Carefully pipette between 59-61 g of CRM into each CRM cup. Record the masses in LabX. In hot weather try and do this relatively quickly to avoid evaporation impacting the weights. 
+9. Place the ‘Junk Seawater’ sample in position 1, and ‘CRM 1’ and ‘CRM 2’ in positions 2 and 3 respectively.
+10. Click ok on the task editor to start the titratration
 
 ## Process the results 
 1. Once titration has completed open the data tab, then Results sets to the left. Select Last 24 hours, and click on the "Titration" run that was just completed and select Export result set > Titration. Then select Export result set > Mass. Data will be exported to the alkalinity_data folder. Click to this folder, then move the two files to the folder with todays date you created earlier (_yyyymmdd_).
+2. Open the "pHCalibration.csv" file in the alkalinity data folder, copy and paste the values from the previous pH calibration but change the date to todays data in yymmdd format. Make a note that you are using previous calibration data. 
 2. Once the titration of all samples is completed, the output files will be saved onto the alkalinity data folder as "Silbiger TA (EP)r1” followed by today’s date. Copy these files into today’s date folder.
 3. Dispose of the CRM samples in the toxic waste container. Rinse with DI water and discard into the toxic waste container again to ensure no mercuric acid goes down the drain.
 4. Open the "Mass" csv from todays date.
@@ -75,9 +61,26 @@ c. Enter salinity values that match the batch number on the CRM bottle. Salinity
 6. Open the R script **NAME AN LINK** update the date to todays date and ensure that the titrant batch constants are correct **DETAIL**
 7. Run the whole script. An output file called “TA_Output_YYYYMMDD.csv” will be created in today’s folder
 8. Open the “TA_Output_YYYYMMDD_CRM.csv” and enter the Batch number and alkalinity value of the batch in a new line. Make two rows for the “CRM 1 Error” and “CRM 2 Error”. The CRM values can also be found [here](https://www.nodc.noaa.gov/ocads/oceans/Dickson_CRM/batches.html)with the salinity data
-9 Calculate error. Error = (CRM Alkalinity - Batch alkalinity)/Batch alkalinity*100. An error of 1% or less is acceptable. If the error is above 1%, the pH calibration and/or the CRM measurements must be redone.
-10. If all good, create a folder within todays date titled CRM and place all the CRM data into this folder
+9 Calculate error. Error = (CRM Alkalinity - Batch alkalinity)/Batch alkalinity*100. An error of 1% or less is acceptable. 
+10. If the error is above 1%, run pH calibration and re measure CRMs.
+11. If all good, create a folder within todays date titled CRM and place all the CRM data into this folder
 _**IMPORTANT**_: If CRM is running low, please submit a purchase request for more, as there is significant lead time for receiving new orders.
+
+## Perform calibration
+1. Place an empty sample cup at position 0. 
+2. Place each buffer in cups and place the cups in positions 1 (pH 7.0), 2 (pH 4.0), and 3 (pH 10.0) of the sample changer. We need 40-60mLs and it can be very inexact. _**The order of the buffers is critical!**_
+3. On the LabX main page, click on analysis (bottom left of the screen) and method (top left of screen). Select the calibration method (pH Cal) and click on the green start button at the top of the screen.
+4. On the LABX main page, top left - click on the Work Bench to see the sample being measured - this is the same information as is shown on titrator touch screen. 
+5. When calibration is completed on the LABX mainscreen open the "DATA" tab and click on results
+a. Check the variation in the pH buffers This should be less than 0.3, if it is greater than this repeat with new pH buffers.
+6. Click on "Result Sets" > "from the Last 24 hours" (also in the "DATA" tab).
+7. Double click the pH calibration results and select the Raw Data tab. Select Print Data Tab then Export To; choose PDF.
+a. Save this file in the folder with todays date (yyyymmdd)
+8. Open the results details section for the calibration and paste the information with slope and zero point into the "pHCalibration.csv" file in the alkalinity data folder
+![image](https://github.com/CraigNorrie/Wiki/assets/42049924/a85e9d2f-11b7-4796-8fb3-fcb08815b4ef)
+9. Go to the "measured values" section, record the e values for each pH buffer on the "pHCalibration.csv" file. You might have to click on the arrow to the right to expand the section to choose each result.
+10. Record the measured temperature of the buffers during the calibration.
+
 
 # Run water samples
 You can run up to 17 water samples at a time. You should run two replicates from each tank or sample to ensure technical replication.
