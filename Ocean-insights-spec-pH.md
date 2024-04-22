@@ -40,5 +40,11 @@ The spectrum will have peaks at both ends, but should be relatively flat from 40
 
 # Run samples
 
+15. Get the m-cresol purple dye out of the fridge right before running samples, no need to warm the dye.
+16. Set the volume on the micro-pipettor to 30 uL (or whatever volume – make sure that the "final dye concentration per shot" value in column G on the Excel sheet is correct- knowing the concentration of the dye from the vial and that the volume of a cuvette is about 30 mL).
+17. Remove cuvette from water bath and dry the sides (rounded surfaces) with a paper towel and wipe the ends (flat sides that light shines through) gently with a Kimwipe. ***Be very careful with the ends, we don't want any scratches interfering with the light path.***
+18. Place the cuvette in the chamber right up against the toggle-shutter with the cuvette ports angled straight up.  Recover the cuvette chamber.
+19. Watch the progress bar go from 0 to 100 % twice. Copy the blank absorbance spectrum by clicking the “copy data to clipboard” button (circled here). 
+![image](https://github.com/CraigNorrie/Craigs_Protocols/assets/42049924/f828bbf2-8c81-4b6d-b19a-19658b1b753b)
 
 
