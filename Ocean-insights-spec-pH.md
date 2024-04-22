@@ -38,6 +38,7 @@ The programme will open showing the spectrum intensity over all wavelengths
 The spectrum will have peaks at both ends, but should be relatively flat from 400-900. The wavelengths we’ll be using are 434,578, and 730, so it’s mostly critical that this reference spectrum is at 0 through those. Normally 434 is the only problematic one, and this is where you might have to mess around with integration time, scans to average, and boxcar width to get a spectrum that doesn’t move around at 434 wavelength. You can click on the graph and a blue vertical line will appear—you can move this by clicking or by changing the wavelength number in the box below, and it will tell you the absorbance measure that is read for that wavelength. Generally I set this to 434 and ensure it’s 0. 
 14. After some time passes (5-10 minutes, depending on how long the light has been on), the emission spectrum of the light changes, becoming non-zero and noisy, especially at the lower wavelengths. Since lower wavelengths are important for our purposes (absorbance at 434 nm is vital for accurate pH calculations with m-cresol purple), it is necessary to recalibrate the light frequently between samples (every 5-10 minutes). <Br>There are lightbulb button in the upper right area of the screen where you can retake the light and dark reference spectrum measurements as needed, which is a good idea because light levels will change over time (even short time!)
 
+# Run samples
 
 
 
