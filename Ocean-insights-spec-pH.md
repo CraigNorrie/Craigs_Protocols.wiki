@@ -27,7 +27,11 @@ The programme will open showing the spectrum intensity over all wavelengths
 9. Set the integration time so that the spectrum is close to but below the blue line. Around 5000 works well<Br>
 ![image](https://github.com/CraigNorrie/Craigs_Protocols/assets/42049924/d4f1db43-686d-46c1-951d-efc08bb8ffe5)<Br>
 10. Set the scans to average to 50, and the boxcar width to 3. Click next.
-### Obtain blanks to calibrate 
-11. 
-
+### Create reference spectrum
+11. Ensure that the spec is sealed and no light can enter. 
+12. Watch the progress bar go from 0 to 100 twice. Click The light bulb. Click next
+11. Open the spec and switch the black switch so it is covering the light source. Watch the progress bar go from 0 to 100 twice. Click the black light bulb. Click finish. Switch the switch again <Br>
+![image](https://github.com/CraigNorrie/Craigs_Protocols/assets/42049924/361f4934-b16d-4b6d-af09-13101df55aad)<Br>
+12. Go to the tab that says "AbsorbanceView_[some number]. <Br>
+![image](https://github.com/CraigNorrie/Craigs_Protocols/assets/42049924/448e6a2a-cd14-4812-93ac-0d33d463d78a)<Br>
 
