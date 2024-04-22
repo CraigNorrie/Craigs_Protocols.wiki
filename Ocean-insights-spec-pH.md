@@ -56,5 +56,7 @@ The spectrum will have peaks at both ends, but should be relatively flat from 40
 
 # Final calculations and clean up
 25. Turn off the light and waterbath and close the Oceanview software. Make sure to remove the final sample from the cuvette holder. 
-
+26. The contents of the cuvettes can go down the drain. Rinse each cuvette (including the outside) 3 times with distilled water and place them back in the basket to dry. Rinse the plugs as well.
+27. Put the plastic bags somewhere to dry.
+28. If the absorbance values did not automatically paste into the "pH sheet" tab then copy and paste these values into this sheet in the appropriate columns. You’ll have to paste special and then “paste as values” and this is where you’ll actually see the pH measurements that come from the spec. These are all for 25C, so they will have to be adjusted for temperature using Seacarb in R (which requires salinity and alkalinity)
 
