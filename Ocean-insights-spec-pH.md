@@ -1,17 +1,33 @@
+Written by NWFSC OA group September 2014, updated March 2022 by Eileen Bates and Miranda Roethler, updated May 2024 by Craig Norrie
+
 # Initial setup 1-2 hours before running samples
 
 1. Plug in and turn on spectrophotometer (spec) light and water bath <Br>
      a. Toggle switch is on the blue box<Br>
 2. Prepare data file<Br>
-a. Open the "Spec pH template.xls" file<Br>
+a. Open the "Craig_spec_data_template.xls" file<Br>
 b. Immediately save as with todays date (yyyymmdd) in appropriate project folder<Br>
 c. Make sure that the dye batch date and vial letter in cell A1 of the "pH Sheet" worksheet match the m-cresol purple vial that you are using. This ensures that the correction coefficients for the effects of m-cresol purple on sample pH (columns U and V) are correct.<Br>
 3. Fill cuvettes with samples and place into numbered bag.<Br>
 a. Use power pipette with 100 ml attachment to fill the cuvettes. Ensure that the cuvette is totally full (including necks) and no air bubbles are present. It is correctly filled when a little water squirts you when you put in the last white cap. <Br>
 b. Enter the sample number and bag number on the first page of the spreadsheet. <Br>
-c. The water bath in the JPG lab fits about 6 cuvettes<Br>
+c. The water bath in the JPG lab fits about 8 cuvettes<Br>
 4. Allow cuvettes to warm to 25 °C for at least 30 minutes
-a. If analysing more than 6 samples after analysing the first cuvette refill with next sample and allow this to warm while doing the others. 
-# Set up oceanview software
+a. If analysing more than 8 samples after analysing the first cuvette refill with next sample and allow this to warm while doing the others. 
+
+# Set up Oceanview software
 The programme will open showing the spectrum intensity over all wavelengths
-5. Ensure the spectrum is in range and is not flat. This should already be the case, but if it isn't it can be adjusted by moving the dial on the attenuator. The spectrum should look like the image below. 
+5. Ensure the spectrum is in range and is not flat. This should already be the case, but if it isn't it can be adjusted by moving the dial on the attenuator. The attenuator is the smallscrew sticking up on top of the light box. The spectrum should look like the image below. <Br> 
+![image](https://github.com/CraigNorrie/Craigs_Protocols/assets/42049924/5362e458-2e5b-4dec-8c28-353a871d908a)
+<Br>
+6. Create a new absorbance spectrum by clicking the top left: <Br>
+![image](https://github.com/CraigNorrie/Craigs_Protocols/assets/42049924/c1ac8287-06e5-43f0-8842-c317e2ad6519)<Br>
+7. Click Absorbance (Concentration)
+8. Click Absorbance only
+9. Set the integration time so that the spectrum is close to but below the blue line. Around 5000 works well<Br>
+![image](https://github.com/CraigNorrie/Craigs_Protocols/assets/42049924/d4f1db43-686d-46c1-951d-efc08bb8ffe5)<Br>
+10. Set the scans to average to 50, and the boxcar width to 3. Click next.
+###Obtain blanks to calibrate 
+11. 
+
+
