@@ -1,5 +1,11 @@
 Written by NWFSC OA group September 2014, updated March 2022 by Eileen Bates and Miranda Roethler, updated May 2024 by Craig Norrie
 
+# Required materials
+* Water bath set to 25 °C
+* M-cresol purple dye
+* 30 mL Cuvettes 
+* P100 pipette and (lots of) tips
+
 # Initial setup 1-2 hours before running samples
 
 1. Plug in and turn on spectrophotometer (spec) light and water bath <Br>
