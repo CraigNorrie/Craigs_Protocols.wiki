@@ -27,7 +27,7 @@ The programme will open showing the spectrum intensity over all wavelengths
 9. Set the integration time so that the spectrum is close to but below the blue line. Around 5000 works well<Br>
 ![image](https://github.com/CraigNorrie/Craigs_Protocols/assets/42049924/d4f1db43-686d-46c1-951d-efc08bb8ffe5)<Br>
 10. Set the scans to average to 50, and the boxcar width to 3. Click next.
-###Obtain blanks to calibrate 
+### Obtain blanks to calibrate 
 11. 
 
 
