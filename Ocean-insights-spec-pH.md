@@ -44,7 +44,17 @@ The spectrum will have peaks at both ends, but should be relatively flat from 40
 16. Set the volume on the micro-pipettor to 30 uL (or whatever volume – make sure that the "final dye concentration per shot" value in column G on the Excel sheet is correct- knowing the concentration of the dye from the vial and that the volume of a cuvette is about 30 mL).
 17. Remove cuvette from water bath and dry the sides (rounded surfaces) with a paper towel and wipe the ends (flat sides that light shines through) gently with a Kimwipe. ***Be very careful with the ends, we don't want any scratches interfering with the light path.***
 18. Place the cuvette in the chamber right up against the toggle-shutter with the cuvette ports angled straight up.  Recover the cuvette chamber.
-19. Watch the progress bar go from 0 to 100 % twice. Copy the blank absorbance spectrum by clicking the “copy data to clipboard” button (circled here). 
+19. Watch the progress bar go from 0 to 100 % twice. Copy the blank absorbance spectrum by clicking the “copy data to clipboard” button (highlighted here). 
 ![image](https://github.com/CraigNorrie/Craigs_Protocols/assets/42049924/f828bbf2-8c81-4b6d-b19a-19658b1b753b)
+20. Paste the blank absorbance spectrum into the first 2 columns (light blue) on the worksheet that corresponds to your sample in the Excel file. Ctrl + v works well. Ensure that there are 5 decimal places at least.<Br>
+![image](https://github.com/CraigNorrie/Craigs_Protocols/assets/42049924/e36e46a6-9711-40d9-8cdf-5dcbfddacb8b)<Br>
+21. Remove the cuvette from the holder, uncap a port, remove 30 µl of sample with the micro-pipettor, eject the tip/seawater into the waste, get a clean tip, and inject the same amount of dye into the sample.<Br>Put the tip right down into the cuvette so that the dye doesn't linger in the port-you can also refill and empty the pipette several times while the tip is in the cuvette sample to try and mix the dye around in the sample). <Br>Re-cap the cuvette and gently invert it 2-3 times to mix the dye.  A small bubble is normal, it will help mix.
+22. Replace the cuvette in the holder exactly how it was placed for the blank. Recover the cuvette chamber. Watch the progress bar go from 0 to 100% twice and copy the absorbance values again. 
+23. Paste the absorbance spectrum and paste it into columns C and D (violet) of the Excel worksheet corresponding to your sample. <Br>
+![image](https://github.com/CraigNorrie/Craigs_Protocols/assets/42049924/ba460e4a-bf67-46c4-81d7-2ba1c175006c)<Br> Check that these values are in the appropriate columns on the "pH sheet" sheet. 
+24. If you are collecting double dye-shot data for dye characterization, add another shot of dye and copy and paste the absorbance spectrum into columns E and F (magenta) of the Excel worksheet.This is the step you need to do for each batch of dye do you can set that batch specific correction factor for your measurements. If your experiment needs to start before you do this, you can add that correction factor into the excel sheet later
+
+# Final calculations and clean up
+25. Turn off the light and waterbath and close the Oceanview software. Make sure to remove the final sample from the cuvette holder. 
 
 
