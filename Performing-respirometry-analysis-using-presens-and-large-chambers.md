@@ -1,6 +1,9 @@
 Written by Lindsay Alma--June 2017, updated Feb 2019 <br>
 Updated by Craig Norrie 6th July 2023 <br>
 
+Ensure probes have been [calibrated ](https://github.com/CraigNorrie/Craigs_Protocols/wiki/Calibrating-presens-respirometer-sensors)in the last week prior to starting this process. 
+
+
 ## Preparing a water bath
 1. Fill a tank with tap or sea water (note: if your water bath is tap water, and your chambers are filled with sea water make sure your salt and fresh water do not mix!)
 2. Your tank should be equipped with a chiller and heater, which can be set at the desired temperature and will work with each other in a feedback loop to maintain a consistent temperature (~±0.1°C)
