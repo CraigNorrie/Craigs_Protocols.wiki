@@ -116,8 +116,8 @@ c. Save these files. <br>
 
 # Replacing titrant bottles
 
-Update the constants in the R code
+Update the constants in the R code. Comment out previous constants and add the new ones using the same format.
 ![image](https://github.com/CraigNorrie/Craigs_Protocols/assets/42049924/4b2b08b2-6f8f-4658-8c61-388ffe0632ae)<Br>
+Add the titrant batch info to the "Titrant batch constants" excel sheet located in the alkalinity data folder. 
 
-*To do - create a csv file with updates for every batch of titrant used. 
 
