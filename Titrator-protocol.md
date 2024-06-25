@@ -39,16 +39,16 @@ _**CAUTION:**_ CRMs are poisoned with mercury (II) chloride (<1%) and should be 
 
 1. Open LabX. Under the methods tab, single-click “Titration” and click “Start task” at the top of the screen. Select T5 (our titrator)
 2. Carefully open the small gray cap on the pH probe, add KCl if needed; the liquid inside the pH probe should be within or above the frosted glass portion.
-3. Insert the probe behind the Temperature Sensor and either across from, or in front of the acid line. Open the gray cap on the side of pH probe. _The stirrer stirs clockwise, so in order to get accurate readings, the acid line should not be directly behind the pH probe_.
-4. Take the sample cups ‘Junk Seawater’, ‘CRM 1’, and ‘CRM 2’ and a serological pipette and pipettor to the scale
-5. Enter the number of samples you wish to run (3 samples – 1 junk and 2 CRMs).
+3. Insert the probe behind the Temperature Sensor and either across from, or in front of the acid line. _The stirrer stirs clockwise, so in order to get accurate readings, the acid line should not be directly behind the pH probe_.
+4. Enter the number of samples you wish to run (3 samples – 1 junk and 2 CRMs).
+5. Take the sample cups ‘Junk Seawater’, ‘CRM 1’, and ‘CRM 2’ and a serological pipette and pipettor to the scale
 6. Type the sample names into the spaces in labx (“JUNK”, “CRM1”, and “CRM2”.
 7. Add between 59-61 g of seawater into the ‘Junk Seawater’ cup. This is a backup in case any bubbles were missed during titrator preparation. Record the mass. This does not need to be perfectly accurate
 8. For each sample, record the batch number of the CRM. Carefully pipette between 59-61 g of CRM into each CRM cup. Record the masses in LabX. In hot weather try and do this relatively quickly to avoid evaporation impacting the weights. 
 9. Place the ‘Junk Seawater’ sample in position 1, and ‘CRM 1’ and ‘CRM 2’ in positions 2 and 3 respectively.
 10. Click ok on the task editor to start the titratration
 
-## Process the results 
+## Process the results - R script
 1. Once titration has completed open the data tab, then Results sets to the left. Select Last 24 hours, and click on the "Titration" run that was just completed and select Export result set > Titration. Then select Export result set > Mass. Data will be exported to the alkalinity_data folder. Click to this folder, then move the two files to the folder with todays date you created earlier (_yyyymmdd_).
 2. Open the "pHCalibration.csv" file in the alkalinity data folder, copy and paste the values from the previous pH calibration but change the date to todays data in yymmdd format. Make a note that you are using previous calibration data. 
 2. Once the titration of all samples is completed, the output files will be saved onto the alkalinity data folder as "Silbiger TA (EP)r1” followed by today’s date. Copy these files into today’s date folder.
@@ -65,6 +65,22 @@ c. Enter salinity values that match the batch number on the CRM bottle. Salinity
 10. If the error is above 1%, run pH calibration and re measure CRMs.
 11. If all good, create a folder within todays date titled CRM and place all the CRM data into this folder
 _**IMPORTANT**_: If CRM is running low, please submit a purchase request for more, as there is significant lead time for receiving new orders.
+
+## Process the results - Shiny Aapp
+1. Once titration has completed open the data tab, then Results sets to the left. Select Last 24 hours, and click on the "Titration" run that was just completed and select Export result set > Titration. Then select Export result set > Mass. Data will be exported to the alkalinity_data folder. Click to this folder, then move the two files to the folder with todays date you created earlier (_yyyymmdd_).
+3. Open the "Mass" csv from todays date.
+4. Create a new salinity file within todays folder (named “Salinity_[todays date].csv”) <br>
+a. Create two columns titled “SampleID” and “salinity”<br>
+b. Copy the sample names from the "Mass" csv a into the SampleID column <br>
+c. Enter salinity values that match the batch number on the CRM bottle. Salinity values can be found [here](https://www.nodc.noaa.gov/ocads/oceans/Dickson_CRM/batches.html). Assume 29.0 for junk sample
+5. Open "Titration shiny app" located in the shiny app in the alkalinity_data folder
+6. Click "Run app" in the top right of the script window
+7. Enter the date of the last calibration from the "pH callibration.csv" file in the Alkalinity_data folder. 
+8. Enter the batch number of the titrant used. This should be on the bottle. If you are processing old samples look up the titrant batch you used form the "JPGlab_titranant_info.csv" file
+9. If this is a a CRM run, check the CRM box.
+10. Click "run"
+11. Open the output file for the CRM and check that the error is within 1%. 
+12. If not within 1% perform a pH calibration
 
 ## Perform calibration
 1. Place an empty sample cup at position 0. 
