@@ -15,7 +15,7 @@
 ## General information 
 Instron testing machine is located in the Department of Mechanical Engineering - 3900 E Stevens Way NE, Seattle, WA 98195.<Br>
 Room : Door code is 6042.<Br>
-You will need to have created an account on CORAL prior to being able to use the instrument. <Br>
+You will need to have created an account on [CORAL](https://www.coral.uw.edu/tomcat/CORAL/) prior to being able to use the instrument. <Br>
 **Ensure that you clean up when you are done. Dust off all around the machine including behind the load frame. Clean off the desk, leave everything as you found it!** Broom behind-ish the load frame, small brush on the bench to the left and dustpan there too. Sweep floor if you make it full of shell bits. <Br>
 
 
