@@ -41,7 +41,7 @@ You will need to have created an account on [CORAL](https://www.coral.uw.edu/tom
 9. Load specimen onto load frame by holding the shell lowering the bit onto one of the pre marked points. <Br>
    a. Lower first with the jog down button, then once it’s relatively close use the fine position <Br>
    b. The jog down button starts slow and goes faster the longer it’s held down so I usually hold it down for a second at a time and just keep pressing it like that <Br><Br>
-   c. When the load frame reads ~1N you are ready to go.
+   c. When the load frame reads ~1N you are ready to go.<Br><Br>
 ![image](https://github.com/user-attachments/assets/e79a651d-86cb-4094-b398-1278fe9e82e5)<Br><Br> 
 10. Press 2 on the pad to zero the extension
 11. Hit "Start test"<Br>
