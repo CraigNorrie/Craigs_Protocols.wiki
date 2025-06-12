@@ -42,5 +42,26 @@ You will need to have created an account on CORAL prior to being able to use the
    a. Lower first with the jog down button, then once it’s relatively close use the fine position <Br>
    b. The jog down button starts slow and goes faster the longer it’s held down so I usually hold it down for a second at a time and just keep pressing it like that <Br>
    c. When the load frame reads ~1N you are ready to go. 
-
-
+10. Press 2 on the pad to zero the extention
+11. Hit "Start test"<Br>
+   a. Pay attention, if the machine starts to go too far (sometimes it will make a weird sound) try to hit stop test as soon as possible or the bit will get stuck and the machine will have to be restarted (luckily though the data isn’t lost, its just a pain in the ass and you might need Bill to help).
+12. Raise the bit using the jog up button and use dust cleaner to clean shell out of the machine. <Br>
+   a. Always make sure the hole is clear before/after running <Br>
+   b. The jog up button is kind of weird, it doesn’t like to go up at first, so press it once and then press it again <Br>
+   c. Also, the jog up and down buttons have to be pressed decently hard <Br>
+13. Repeat at nauseum
+## Saving data and cleanup
+14. Save as yearmonthday <Br>
+   a. Will save to the fisheries file 
+15. Hit finish, a pop-up will appear, hit no 
+16. Open the fisheries folder and the coral member drive on the computer, select the files from today and drag into the coral member drive 
+17. You should be able to view the folders on your coral, make sure to save to your computer/google drive, they sometimes have a lifespan and will be deleted after weeks <Br>
+18. On coral, to find files: Go to “profile” then go to “files” and click on the first blue link (it’s highlighted in green for me), and then a new tab should open with your files. Raw data will be in the folder and graphs  <Br>
+   a. **Immediately log on to coral on your own computer and download the data.**<Br>
+19. Go back to Coral and hit disable (This will turn off the machine and you wont be able to move it at all after disabling so make sure the machine is raised, you can always enable again though) 
+20. Log off of coral. _Do this as soon as you are done._
+## Cleanup
+1. Take off drill bit and put with other tools 
+2. Grab broom and dustpan and sweep up shell bits 
+3. **ENSURE THAT THERE IS NO SHELL DEBRIS ANYWHERE.**
+4. Leave the room exactly as you found it.
