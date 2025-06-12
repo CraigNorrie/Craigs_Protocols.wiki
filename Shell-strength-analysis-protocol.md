@@ -2,7 +2,11 @@
 
 ### Written by Hailey Dockery, modified and updated by Craig Norrie
 [Bill Kuykendall](billkuyk@uw.edu) in the School of Engineering is the keeper of the testing machine. Contact Bill to organise training and access to the instrument. <Br>
-
+## General information 
+Instron testing machine is located in the Department of Mechanical Engineering - 3900 E Stevens Way NE, Seattle, WA 98195.<Br>
+Room : Door code is 6042.<Br>
+You will need to have created an account on [CORAL](https://www.coral.uw.edu/tomcat/CORAL/) prior to being able to use the instrument. <Br>
+**Ensure that you clean up when you are done. Dust off all around the machine including behind the load frame. Clean off the desk, leave everything as you found it!** Broom behind-ish the load frame, small brush on the bench to the left and dustpan there too. Sweep floor if you make it full of shell bits. <Br>
 ## Lab Rules 
 * Training by, and only by, lab staff is required before using any of the equipment.
 * No food or drink is allowed in the lab.
@@ -24,13 +28,6 @@
 * Bit to do the puncturing (2.6 mm)
 * The base of the bit (covered in plastic)
 * Sharpie
-
-## General information 
-Instron testing machine is located in the Department of Mechanical Engineering - 3900 E Stevens Way NE, Seattle, WA 98195.<Br>
-Room : Door code is 6042.<Br>
-You will need to have created an account on [CORAL](https://www.coral.uw.edu/tomcat/CORAL/) prior to being able to use the instrument. <Br>
-**Ensure that you clean up when you are done. Dust off all around the machine including behind the load frame. Clean off the desk, leave everything as you found it!** Broom behind-ish the load frame, small brush on the bench to the left and dustpan there too. Sweep floor if you make it full of shell bits. <Br>
-
 
 ## Protocol
 1. Log onto the instrument<Br>
