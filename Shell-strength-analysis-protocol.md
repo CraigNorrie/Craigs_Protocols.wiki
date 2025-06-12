@@ -20,7 +20,7 @@ You will need to have created an account on [CORAL](https://www.coral.uw.edu/tom
 * Never attempt to install or remove grips, load cells, or fixtures unless you have been trained to do so by, and only by, the lab staff.
 * Install the polycarbonate blast door when testing specimens with the potential to produce shrapnel when they break. If you are unsure what will happen, always install the blast door.
 
-## Supplies
+## Supplies for shell strength testing
 * Outside calipers to measure shell thickness
 * Vernier Calipers 
 * Instron testing machine
