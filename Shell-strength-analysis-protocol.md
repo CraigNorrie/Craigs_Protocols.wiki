@@ -40,9 +40,10 @@ You will need to have created an account on [CORAL](https://www.coral.uw.edu/tom
    d. If thickness isn’t put in correctly, you get an error. 
 9. Load specimen onto load frame by holding the shell lowering the bit onto one of the pre marked points. <Br>
    a. Lower first with the jog down button, then once it’s relatively close use the fine position <Br>
-   b. The jog down button starts slow and goes faster the longer it’s held down so I usually hold it down for a second at a time and just keep pressing it like that <Br>
-   c. When the load frame reads ~1N you are ready to go. 
-10. Press 2 on the pad to zero the extention
+   b. The jog down button starts slow and goes faster the longer it’s held down so I usually hold it down for a second at a time and just keep pressing it like that <Br><Br>
+   c. When the load frame reads ~1N you are ready to go.
+![image](https://github.com/user-attachments/assets/e79a651d-86cb-4094-b398-1278fe9e82e5)<Br><Br> 
+10. Press 2 on the pad to zero the extension
 11. Hit "Start test"<Br>
    a. Pay attention, if the machine starts to go too far (sometimes it will make a weird sound) try to hit stop test as soon as possible or the bit will get stuck and the machine will have to be restarted (luckily though the data isn’t lost, its just a pain in the ass and you might need Bill to help).
 12. Raise the bit using the jog up button and use dust cleaner to clean shell out of the machine. <Br>
