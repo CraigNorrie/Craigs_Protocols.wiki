@@ -61,6 +61,8 @@ You will need to have created an account on [CORAL](https://www.coral.uw.edu/tom
    b. The jog up button is kind of weird, it doesn’t like to go up at first, so press it once and then press it again <Br>
    c. Also, the jog up and down buttons have to be pressed decently hard <Br>
 13. Repeat at nauseum
+### Errors
+1. If the load is exceeded then go to frame settings in the top right. Then click enable, then you can go back to running things as before. Frame settings looks like a little icon of the machine.
 ## Saving data and cleanup
 14. Save as yearmonthday <Br>
    a. Will save to the fisheries file 
@@ -71,6 +73,7 @@ You will need to have created an account on [CORAL](https://www.coral.uw.edu/tom
    a. **Immediately log on to coral on your own computer and download the data.**<Br>
 19. Go back to Coral and hit disable (This will turn off the machine and you wont be able to move it at all after disabling so make sure the machine is raised, you can always enable again though) 
 20. Log off of coral. _Do this as soon as you are done._
+
 ## Cleanup
 1. Take off drill bit and put with other tools 
 2. Grab broom and dustpan and sweep up shell bits 
