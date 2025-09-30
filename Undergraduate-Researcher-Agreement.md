@@ -11,6 +11,7 @@
 * Be organized. Attention to detail about things like file names and organization is critical for a project of this size/complexity. 
 * QAQC your data as you go. Things to check for include: capitalization, spaces, placement of decimal places, number transposition. 
 * Be independent, and don’t be afraid to do detective work on your own if I’m not around. That said, please do reach out if you are genuinely stuck in a rut and need suggestions. I want this project to be collaborative, but also for you to feel like you have the tools/knowledge/skillset to work independently by the end of the project. 
+* Before you come to me with a problem I expect you to have thought though this and come up with some possible solutions to discuss. It is fine if these are  totally off the wall and impractical, but by bringing me a potential solution it highlights that you have thought through the problem. 
 * Maintain a high level of professionalism, self-motivation, engagement, scientific curiosity, and ethical standards. 
 * Keep a virtual lab notebook/diary of your progress, and decisions you make. Update it every time you work on the project. 
 * Regularly save and back up your work. Store all of your important files in multiple locations (i.e. both on your computer and also an external place such as iCloud, GitHub, Google Drive, etc.). Get used to pushing/pulling Github repos at the beginning AND end of each work session.
