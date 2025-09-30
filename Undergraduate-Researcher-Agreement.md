@@ -15,6 +15,7 @@
 * Maintain a high level of professionalism, self-motivation, engagement, scientific curiosity, and ethical standards. 
 * Keep a virtual lab notebook/diary of your progress, and decisions you make. Update it every time you work on the project. 
 * Regularly save and back up your work. Store all of your important files in multiple locations (i.e. both on your computer and also an external place such as iCloud, GitHub, Google Drive, etc.). Get used to pushing/pulling Github repos at the beginning AND end of each work session.
+* If you are working in the lab as part of the requirements for an internship/class and you need to complete certain requirements or administrative requirements please let me know what these are as soon as possible. I'm often not given all of the details for these aspects as I have a primarily research based role. 
 ## Communication preferences
 * If no immediate help is needed, please email.
 * If immediate (<2 working hrs turnaround) help is needed, feel free to text.
