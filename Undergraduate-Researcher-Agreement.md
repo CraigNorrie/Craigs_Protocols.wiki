@@ -11,15 +11,14 @@
 * Be organized. Attention to detail about things like file names and organization is critical for a project of this size/complexity. 
 * QAQC your data as you go. Things to check for include: capitalization, spaces, placement of decimal places, number transposition. 
 * Be independent, and don’t be afraid to do detective work on your own if I’m not around. That said, please do reach out if you are genuinely stuck in a rut and need suggestions. I want this project to be collaborative, but also for you to feel like you have the tools/knowledge/skillset to work independently by the end of the project. 
-* Before you come to me with a problem I expect you to have thought though this and come up with some possible solutions to discuss. It is fine if these are  totally off the wall and impractical, but by bringing me a potential solution it highlights that you have thought through the problem. 
 * Maintain a high level of professionalism, self-motivation, engagement, scientific curiosity, and ethical standards. 
 * Keep a virtual lab notebook/diary of your progress, and decisions you make. Update it every time you work on the project. 
 * Regularly save and back up your work. Store all of your important files in multiple locations (i.e. both on your computer and also an external place such as iCloud, GitHub, Google Drive, etc.). Get used to pushing/pulling Github repos at the beginning AND end of each work session.
 ## Communication preferences
 * If no immediate help is needed, please email.
-* If immediate (<6 working hrs turnaround) help is needed, feel free to text.
+* If immediate (<2 working hrs turnaround) help is needed, feel free to text.
 * Let me know if there is a style of communication that you prefer, and we can adjust the above as necessary.
-* Particularly for image judgement calls or requests for opinions on methodology – I prefer you contact me right away, as opposed to waiting for weekly meetings – that way you don’t have to go back and redo things later. Also, if you’re on the fence on whether something is worth contacting me about, when it comes to image judgement calls, err on the side of contacting me too much, as opposed to contacting me too little, especially at the beginning as we are getting the methodology worked out.
+* Particularly for judgement calls or requests for opinions on methodology – I prefer you contact me right away, as opposed to waiting for weekly meetings – that way you don’t have to go back and redo things later. Also, if you’re on the fence on whether something is worth contacting me about, when it comes to image judgement calls, err on the side of contacting me too much, as opposed to contacting me too little, especially at the beginning as we are getting the methodology worked out.
 * If you are stuck on a problem, I expect you to come to me with at least one proposed solution. This could be as off the wall as you like, but I want you to demonstrate you have thought about a way to solve this problem on your own. 
 * I have an open door policy and am happy to chat during normal working hours about anything, work-related or not.
 * Be responsive to advice and constructive criticism. The feedback you get from me is intended to improve your scientific work. 
