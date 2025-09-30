@@ -6,7 +6,7 @@
 * Notify me in advance if you are going to be late or absent for a meeting. Show up on-time and prepared for meetings. 
 * Plan to be flexible on the timing of these meetings as personal schedules, fieldwork, etc. may change the scheduling. 
 * We will set up a shared meeting notes document for you to document the action items, to do lists, and questions before and after each meeting.
-* Be on time. Don't schedule a meeting for the exact second that a class finishes, and if you are going to be more than 5 minute late please let me know BEFORE the meeting if possible - but if you can't let me know beforehand 
+* Be on time. If you are going to be more than 5 minute late please let me know BEFORE the meeting if possible. I realise things can happen to delay you and you may not be able to let me know beforehand, but as soon as you do know that you will be late, please reach out.  Don't schedule a meeting for the exact second that a class finishes as you will need time to get to the meeting. 
 ## Research expectations
 * Please take this research seriously and with attention to detail, with the understanding that this work is going to end up in a peer-reviewed journal. 
 * Be organized. Attention to detail about things like file names and organization is critical for a project of this size/complexity. 
