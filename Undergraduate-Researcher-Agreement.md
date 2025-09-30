@@ -45,5 +45,8 @@ In our lab, the requirement for co-authorship is that you must help with at leas
 * Feel free to send reminder emails (no later than 2 days before any letter is due) if you haven't heard from me that I submitted something for you. I won't find these annoying - it may have just slipped my mind to let you know I submitted your letter or I may be in the process of writing. Either way, a reminder 2 days before it's due is always nice.
 * Let me know how it turns out! It's always great to hear what you end up doing next.
 
-
+## Professional goals
+* I want to help you get to where you want to be so please let me know how I can help you achieve any of your scientific goals.
+* If there is a certain technique, skill, or area of interest that really interests you please let me know and I will try and help you learn about it.
+* Feel free to ask me questions about how I got to where i am, what I studied, what pathway I took to get here. The more you know about different paths in science, the more options that are open to you. 
 
