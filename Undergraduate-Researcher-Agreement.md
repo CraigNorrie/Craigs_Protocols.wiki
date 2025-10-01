@@ -16,6 +16,7 @@
 * Keep a virtual lab notebook/diary of your progress, and decisions you make. Update it every time you work on the project. 
 * Regularly save and back up your work. Store all of your important files in multiple locations (i.e. both on your computer and also an external place such as iCloud, GitHub, Google Drive, etc.). Get used to pushing/pulling Github repos at the beginning AND end of each work session.
 * If you are working in the lab as part of the requirements for an internship/class and you need to complete certain requirements or administrative requirements please let me know what these are as soon as possible. I'm often not given all of the details for these aspects as I have a primarily research based role. 
+* You can use American style spellings and grammar if you must:stuck_out_tongue:
 ## Communication preferences
 * If no immediate help is needed, please email.
 * If immediate (<2 working hrs turnaround) help is needed, feel free to text.
@@ -50,3 +51,7 @@ In our lab, the requirement for co-authorship is that you must help with at leas
 * If there is a certain technique, skill, or area of interest that really interests you please let me know and I will try and help you learn about it.
 * Feel free to ask me questions about how I got to where i am, what I studied, what pathway I took to get here. The more you know about different paths in science, the more options that are open to you. 
 
+## What you can expect from me
+* I will provide background information (e.g., readings, protocols) on our research. If you have never used GoogleScholar or online library databases, I will show you how to navigate those sites to download primary literature.
+* I will respond to all your emails within 48 hours, unless I am sick or there is an emergency, in which case, I will do my best to communicate to the team that my responses may be delayed
+* I will advocate for you! If there are any challenges (personal or professional) that you are facing, I will do my best to empower you and/or help you resolve them. As a member of my research team, I care about you as an individual, not just as a researcher
