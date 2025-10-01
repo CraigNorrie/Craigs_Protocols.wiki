@@ -16,6 +16,8 @@
 * Keep a virtual lab notebook/diary of your progress, and decisions you make. Update it every time you work on the project. 
 * Regularly save and back up your work. Store all of your important files in multiple locations (i.e. both on your computer and also an external place such as iCloud, GitHub, Google Drive, etc.). Get used to pushing/pulling Github repos at the beginning AND end of each work session.
 * If you are working in the lab as part of the requirements for an internship/class and you need to complete certain requirements or administrative requirements please let me know what these are as soon as possible. I'm often not given all of the details for these aspects as I have a primarily research based role. 
+* Mistakes are normal — hiding them is not. Be honest if something goes wrong so we can fix it together.
+* I encourage you to take opportunities to present at conferences, join lab meetings, or co-author abstracts.
 * You can use American style spellings and grammar in your writing if you must (even though New Zealand/British style is clearly superior :stuck_out_tongue:)
 ## Communication preferences
 * If no immediate help is needed, please email.
@@ -26,6 +28,7 @@
 * I have an open door policy and am happy to chat during normal working hours about anything, work-related or not.
 * Be responsive to advice and constructive criticism. The feedback you get from me is intended to improve your scientific work. 
 * If there is something about my mentoring style that is proving difficult for you, please tell me so that you give me an opportunity to find an approach that works for you. No single style works for everyone; no one style is expected to work all the time. I will not be offended!
+* If expectations (e.g., deadlines, communication) are consistently not being met, we will meet to make a plan for improvement.
 Let me know about any programme requirements in advance. We need you to be responsible for meeting all the requirements from your programme. 
 ## Co-authorship
 In our lab, the requirement for co-authorship is that you must help with at least 3 elements of the paper/project to be considered a coauthor:
@@ -48,10 +51,15 @@ In our lab, the requirement for co-authorship is that you must help with at leas
 
 ## Professional goals
 * I want to help you get to where you want to be so please let me know how I can help you achieve any of your scientific goals.
-* If there is a certain technique, skill, or area of interest that really interests you please let me know and I will try and help you learn about it.
+* Let me know if you’re interested in additional training (coding, statistics, field methods, etc.). I’ll do my best to connect you to resources.
 * Feel free to ask me questions about how I got to where i am, what I studied, what pathway I took to get here. The more you know about different paths in science, the more options that are open to you. 
+* I encourage you to take opportunities to present at conferences, join lab meetings, or co-author abstracts.
 
 ## What you can expect from me
 * I will provide background information (e.g., readings, protocols) on our research. If you have never used GoogleScholar or online library databases, I will show you how to navigate those sites to download primary literature.
 * I will respond to all your emails within 48 hours, unless I am sick or there is an emergency, in which case, I will do my best to communicate to the team that my responses may be delayed
 * I will advocate for you! If there are any challenges (personal or professional) that you are facing, I will do my best to empower you and/or help you resolve them. As a member of my research team, I care about you as an individual, not just as a researcher
+
+## Exit and transition
+* Before we finish our time working together we’ll have a wrap-up meeting to review your work and make sure all files, notes, and code are in good shape for handover.
+* Please leave behind clear documentation (“readme” notes, annotated code, updated lab notebook) so that others can build on your work.
