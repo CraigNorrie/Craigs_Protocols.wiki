@@ -1,3 +1,10 @@
+## Culture and conduct
+* Treat everyone in the lab (and outside collaborators) with respect and professionalism. We value inclusivity, curiosity, and constructive dialogue.
+* Be generous with credit and collaborative in spirit — this is a team effort.
+* Harassment or discrimination of any kind will not be tolerated.
+* Safety in the lab is important! Complete all required safety training before beginning lab or field work. This includes chemical, biological, or field trainings where appropriate. 
+* Follow all safety protocols — no exceptions.
+* If you need accommodations or flexibility for health, family, or other reasons, let me know. I’ll work with you to make sure you can still succeed in this project.
 ## Meeting
 * We will set meetings, generally lasting 15 min – 1 hour at a frequency that makes the most sense to the work we are doing together 
 * This meeting will be for project updates and discussions. Make sure that you also use this time to communicate new ideas that you have about your work and challenges that you are facing. Remember: I cannot address or advise about issues that you do not bring to my attention.
@@ -54,12 +61,11 @@ In our lab, the requirement for co-authorship is that you must help with at leas
 * Let me know if you’re interested in additional training (coding, statistics, field methods, etc.). I’ll do my best to connect you to resources.
 * Feel free to ask me questions about how I got to where i am, what I studied, what pathway I took to get here. The more you know about different paths in science, the more options that are open to you. 
 * I encourage you to take opportunities to present at conferences, join lab meetings, or co-author abstracts.
-
+* I’m happy to talk about career paths, grad school, or how to build your network in science.
+## Exit and transition
+* Before we finish our time working together we’ll have a wrap-up meeting to review your work and make sure all files, notes, and code are in good shape for handover.
+* Please leave behind clear documentation (“readme” notes, annotated code, updated lab notebook) so that others can build on your work.
 ## What you can expect from me
 * I will provide background information (e.g., readings, protocols) on our research. If you have never used GoogleScholar or online library databases, I will show you how to navigate those sites to download primary literature.
 * I will respond to all your emails within 48 hours, unless I am sick or there is an emergency, in which case, I will do my best to communicate to the team that my responses may be delayed
 * I will advocate for you! If there are any challenges (personal or professional) that you are facing, I will do my best to empower you and/or help you resolve them. As a member of my research team, I care about you as an individual, not just as a researcher
-
-## Exit and transition
-* Before we finish our time working together we’ll have a wrap-up meeting to review your work and make sure all files, notes, and code are in good shape for handover.
-* Please leave behind clear documentation (“readme” notes, annotated code, updated lab notebook) so that others can build on your work.
