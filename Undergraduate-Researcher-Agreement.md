@@ -5,6 +5,11 @@
 * Safety in the lab is important! Complete all required safety training before beginning lab or field work. This includes chemical, biological, or field trainings where appropriate. 
 * Follow all safety protocols — no exceptions.
 * If you need accommodations or flexibility for health, family, or other reasons, let me know. I’ll work with you to make sure you can still succeed in this project.
+## What you can expect from me
+* I will provide background information (e.g., readings, protocols) on our research. If you have never used GoogleScholar or online library databases, I will show you how to navigate those sites to download primary literature.
+* I will respond to all your emails within 48 hours, unless I am sick or there is an emergency, in which case, I will do my best to communicate to the team that my responses may be delayed
+* I will advocate for you! If there are any challenges (personal or professional) that you are facing, I will do my best to empower you and/or help you resolve them. As a member of my research team, I care about you as an individual, not just as a researcher
+
 ## Meeting
 * We will set meetings, generally lasting 15 min – 1 hour at a frequency that makes the most sense to the work we are doing together 
 * This meeting will be for project updates and discussions. Make sure that you also use this time to communicate new ideas that you have about your work and challenges that you are facing. Remember: I cannot address or advise about issues that you do not bring to my attention.
@@ -65,7 +70,3 @@ In our lab, the requirement for co-authorship is that you must help with at leas
 ## Exit and transition
 * Before we finish our time working together we’ll have a wrap-up meeting to review your work and make sure all files, notes, and code are in good shape for handover.
 * Please leave behind clear documentation (“readme” notes, annotated code, updated lab notebook) so that others can build on your work.
-## What you can expect from me
-* I will provide background information (e.g., readings, protocols) on our research. If you have never used GoogleScholar or online library databases, I will show you how to navigate those sites to download primary literature.
-* I will respond to all your emails within 48 hours, unless I am sick or there is an emergency, in which case, I will do my best to communicate to the team that my responses may be delayed
-* I will advocate for you! If there are any challenges (personal or professional) that you are facing, I will do my best to empower you and/or help you resolve them. As a member of my research team, I care about you as an individual, not just as a researcher
