@@ -1,3 +1,5 @@
+Developed by Lindsay Alma, revised by Craig Norrie
+
 ## Materials
 ### Cleaning
 •	Wire Scrub Brushes <br>
