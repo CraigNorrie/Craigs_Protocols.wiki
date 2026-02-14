@@ -11,7 +11,10 @@ This protocol is to use the [Qiagen DNeasy Blood and Tissue Kit](https://www.qia
 
 ### Protocol
 1. Add 180 μl Buffer ATL.
-2. Add 20 μl proteinase K
-3. 
+2. Add 20 μl proteinase K.
+2. Mix by pulse vortexing (start/stop every few secs. The centrifugal forces of the start and stop help break tissue apart).
+3. Incubate at 56°C until completely lysed - you shouldn't be able to see any tissue in the tube. For small amounts of oyster adductor muscle this takes approximately 30 mins. 
+4. Approximately every 10 minute mix the tubes by cortexing
+5. 
 
 
