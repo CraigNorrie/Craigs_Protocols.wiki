@@ -1,7 +1,7 @@
 ## Protocol for extracting DNA from oyster samples using Qiagen DNeasy powersoil pro kit
 <br>
 1. Spin the PowerBead Pro tube briefly to ensure the beads have settled at the bottom. 
-(Short cycle on centrifuge)
+(Short cycle on centrifuge)<br>
 2. Add up to 250mg of tissue and 800 µl of solution CD1. vortex briefly to mix. 
 34. Homogenize samples thoroughly using the PowerLyzer 24 Homogenizer (blue beating machine). Homogenize for 2 cycles at 2000 rpm for 30 seconds.
 Do not overtighten & ensure hublock is engaged.
