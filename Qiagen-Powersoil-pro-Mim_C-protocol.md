@@ -1,17 +1,24 @@
 ## Protocol for extracting DNA from oyster samples using Qiagen DNeasy powersoil pro kit
 <br>
 1. Spin the PowerBead Pro tube briefly to ensure the beads have settled at the bottom. 
+(Short cycle on centrifuge)
+2. 
+
+
+
+
+1. Spin the PowerBead Pro tube briefly to ensure the beads have settled at the bottom. 
 (Short cycle on centrifuge)<br>
-2. Add up to 250mg of tissue and 800 µl of solution CD1. vortex briefly to mix. 
-34. Homogenize samples thoroughly using the PowerLyzer 24 Homogenizer (blue beating machine). Homogenize for 2 cycles at 2000 rpm for 30 seconds.
-Do not overtighten & ensure hublock is engaged.
-Centrifuge the PowerBead Pro tube at 15,000 rcf for 1 minute. 
-Transfer supernatant to a clean 2 ml microfuge tube.
-Set the pipette to 700 µl, expect 500-600 µl. Supernatant may still contain particles. 
-Push the layer of proteinous goo that forms on top to the side, then pipet supernatant.
-Add 200 µl of Solution CD2 and vortex for 5 seconds. 
+2. Add up to 250mg of tissue and 800 µl of solution CD1. vortex briefly to mix.<br> 
+3. Homogenize samples thoroughly using the PowerLyzer 24 Homogenizer (blue beating machine). Homogenize for 2 cycles at 2000 rpm for 30 seconds.
+Do not overtighten & ensure hublock is engaged.<br>
+Centrifuge the PowerBead Pro tube at 15,000 rcf for 1 minute. <br>
+Transfer supernatant to a clean 2 ml microfuge tube.<br>
+Set the pipette to 700 µl, expect 500-600 µl. Supernatant may still contain particles. <br>
+Push the layer of proteinous goo that forms on top to the side, then pipet supernatant.<br>
+Add 200 µl of Solution CD2 and vortex for 5 seconds. <br>
 CD2 is kept in the fridge
-Centrifuge at 15,000 rcf for 1 minute. Then, avoiding the pellet, transfer up to 700 µl of the supernatant to a clean 2 ml microcentrifuge tube
+Centrifuge at 15,000 rcf for 1 minute. Then, avoiding the pellet, transfer up to 700 µl of the supernatant to a clean 2 ml microcentrifuge tube<br>
 Expect 500-600 µl 
 Add 600 µl of Solution CD3 (double-check bottle & volume) and vortex for 5 seconds. 
 Load 650 µl of the lysate onto an MB Spin Column and centrifuge at 15,000 rcf for 1 minute.
