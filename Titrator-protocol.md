@@ -17,12 +17,10 @@ _**IMPORTANT**_: If the volume of HCl is below the halfway mark, please submit a
 2. Open LabX.
 3. Turn the Rondolino on (switch on rear, lower right). It will perform a brief system check, where the probes will raise, and the carousel will rotate, before returning the probes and carousel to their original positions.
 4. Press “ok” on the touchscreen module for every probe/instrument detected.
-5. If a sample cup is not already present, press the left blue button on top of the Rondolino (rotates carousel 180˚) and place an empty cup for HCL at position 0. Rotate the carousel back to position 0. <Br>
-_Tip_: if no rotation occurs, check the wire connections at the back of the Rondolino.
 
-## Prepare the Titrator
+
+## Prepare the Titrator by Removing All Bubbles From Tubing
 1. Examine all red tubing for bubbles. Any bubbles must be removed to ensure accurate volume measurements during titrations.
-2. Use a Kimwipe to wipe off the water rinse tube
 3. Add cups to positions 1 and 2. 
 4. On labX start the method titled BURETTE RINSE. This will do three cycles of pushing hcl through the titrator. (or, On the titrator touchscreen, select Manual > Burette Rinse, accept the defaults and push START.)
 5. Agitate the tubing by flicking or lightly tapping areas with bubbles to aid their expulsion. Use cellphone flashlight behind the tubing to check for bubbles.
