@@ -37,3 +37,11 @@ Protocol for extracting DNA from oyster samples using the Qiagen DNeasy PowerSoi
 18. Add 100 µl of Solution C6 to the center of the white filter membrane.
 19. Centrifuge at 15,000 rcf for 1 minute.
 20. Discard the MB Spin Column. Freeze the eluted DNA at -80°C for future analysis.
+
+# Nanodrop protocol
+1. Select DSDNA on the nanodrop. 
+2. Set blank by placing 1.5 µl of ultrupure water on the stage. Press "Blank". Repeat.
+3. Wipe with a kimwipe.
+3. Place 1.5 µl of sample on stage. Press "Sample"
+4. Record the concentration of DNA (ng/µl) and the quality of the DNA (260/260 reading)
+19. Set a blank by placing 1.5 µl
