@@ -1,4 +1,4 @@
-Protocol for releasing biofilm communities from shell fragments for DNA extraction (Padilla-Gamiño Lab)
+Protocol for releasing biofilm communities from shell fragments for DNA extraction
 
 Method developed with input from Kyle Asfahl.
 
@@ -30,9 +30,10 @@ _**All nanopure water used in this protocol must be autoclaved before use.**_
 _**Wear gloves**_ - DTT is an irritant.
 1. Weigh 1.54 g DTT into a sterile 15 mL tube.
 2. Add ~8 mL autoclaved nanopure water and invert until dissolved, then bring to 10 mL.
-3. Filter-sterilise through a 0.22 µm syringe filter into a fresh sterile tube.
+3. Filter-sterilise the solution through a 0.22 µm syringe filter into a fresh sterile tube.
+ - _**This step is essential**_ - the DTT powder is not sterile, and DTT cannot be autoclaved.
 4. Aliquot into sterile microcentrifuge tubes (100 µL aliquots = one sample; 350 µL = a 50 mL batch). Label "1 M DTT, filter-sterilised" with the date and store at -20 °C.
- - Thaw one aliquot per use and discard leftovers. Do not autoclave or refreeze - DTT oxidises in solution.
+ - Thaw one aliquot per use and discard leftovers. Do not refreeze - DTT oxidises in solution.
  - 10 mL of stock makes ~1.5 L of release buffer (~100 samples at 15 mL each).
 
 # Release buffer (RB)
@@ -54,7 +55,8 @@ Mix gently by inversion (~10 times) and label "RB: 1X PBS, 0.1% Tween 80, 6.5 mM
 1. Make the release buffer (see above).
 2. Remove the shell sample from the Whirl-Pak. Using a sterile razor blade, scrape as much biofilm as possible into a sterile sample cup, then place the shell itself in the cup. <Br>
  - Scraping removes much more biofilm than agitation alone (left: shaking only; right: shaking and scraping). <Br>
-[DRAG IMAGE: shells - "Only shaking" vs "Shake & scrape"]
+<img width="400" alt="Shell fragments after shaking only vs shaking and scraping" src="https://github.com/user-attachments/assets/e67c1798-f8a4-44a4-a28e-9f888d06f2b8" />
+
 3. Add 10 mL of release buffer to the Whirl-Pak to rinse out any remaining material, then tip this into the sample cup.
 4. Add 5 mL of release buffer directly to the sample cup.
 5. Pulse vortex for 1 minute.
@@ -62,12 +64,12 @@ Mix gently by inversion (~10 times) and label "RB: 1X PBS, 0.1% Tween 80, 6.5 mM
 7. Pulse vortex for 1 minute.
 8. Let sit at room temperature for another 10 minutes.
 9. Move all material and liquid to a sterile 15 mL conical tube.
-10. Centrifuge for 10 minutes at 4,000 rpm
-<img width="1699" height="1279" alt="image" src="https://github.com/user-attachments/assets/f766ed8b-4a23-4a5c-94be-cec9785e053a" />
+10. Centrifuge for 10 minutes at 4,000 rpm. <Br>
+<img width="400" alt="Pellets in 15 mL tubes after centrifuging" src="https://github.com/user-attachments/assets/f766ed8b-4a23-4a5c-94be-cec9785e053a" />
 
 11. Aspirate off the supernatant.
 12. Transfer the pellet to a 1.5 mL tube. <Br>
-<img width="963" height="1279" alt="image" src="https://github.com/user-attachments/assets/6864170f-e92f-43f3-96bd-f6a9d3d9147a" />
+<img width="300" alt="Pellets transferred to 1.5 mL tubes" src="https://github.com/user-attachments/assets/6864170f-e92f-43f3-96bd-f6a9d3d9147a" />
 
 _**UNRESOLVED - needs work for the next project:**_ The pellet at the bottom of the 15 mL conical tube cannot be reached or drawn up with a pipette, so transferring it to a 1.5 mL tube (step 12) is a problem. Constraints: the pellet should only be resuspended in RB or PBS, and new equipment is undesirable because of the risk to sterility.
 
