@@ -29,7 +29,7 @@ Any bubbles in the red tubing must be removed to ensure accurate volume measurem
 4. Repeat steps 1-3 until all bubbles are purged.
 5. Rinse the acid cup with DI water and leave inverted on drying rack above sink when finished.
 
-# Measure CRMs (CO2 Reference Materials) and Calibrate the pH probe if necessary - Do this once a week at least
+# Measure CRMs (Certified Reference Materials) and Calibrate the pH probe if necessary - Do this once a week at least
 
 ## Measure CRMs
 This is to ensure precision of the titrations <Br>
@@ -63,7 +63,7 @@ d. Click **Run**. The app uses the most recent calibration in "pHCalibration.csv
 _**IMPORTANT**_: If CRM is running low, please submit a purchase request for more, as there is significant lead time for receiving new orders.
 
 ## Alternative: process the results with the R script
-Use this only if the app is unavailable. The app is the preferred method.
+
 1. Export the Titration and Mass files from LabX and move them into today's folder (step 1 above). The titration file must keep its LabX name, "Silbiger TA (EP)r1_yyyymmdd_.csv".
 2. Make sure today's calibration is in "pHCalibration.csv". If you performed a calibration through the app's **Perform calibration** tab, this is already done. If not (e.g. the app is unavailable), add it manually - see [Manually adding a calibration](#manually-adding-a-calibration). You do **not** need to copy the previous calibration forward; the most recent complete calibration is used.
 3. Create a salinity file in today's folder (named “Salinity_[todays date].csv”) with columns “SampleID” and “salinity”, with sample names in the same order as the "Mass" csv. For CRMs, use the salinity for the batch from the [Dickson CRM website](https://www.ncei.noaa.gov/access/ocean-carbon-acidification-data-system/oceans/Dickson_CRM/batches.html). Use 29.0 for the junk sample.
@@ -120,7 +120,7 @@ d. Save the file. <br>
 11. Turn off the titrator.
 12. Cap the HCl amber bottle.
 
-# Update data repositories
+# Update data repositories if this is set up
 1. Open github desktop
 2. Make sure that the correct repository is selected ("alkalinity_data")
 3. Add a comment describing what you did (usually "updated titration") and click the blue "commit to main" button
