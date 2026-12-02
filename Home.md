@@ -32,6 +32,9 @@ These protocols are free to use and adapt. If you use them in published work, pl
 
 # Publications using these methods
 * Norrie CR, McElhany P, Busch S, Davis J, Padilla-Gamiño J (2025). Differential performance of diploid, mated triploid, and induced triploid Pacific oysters under varied environmental conditions: insights into impacts of temperature, dissolved oxygen, and pCO2. *Aquaculture* 609: 742866. [doi:10.1016/j.aquaculture.2025.742866](https://doi.org/10.1016/j.aquaculture.2025.742866) - respirometry, titration, spec pH, tagging
+* Norrie CR, Busch DS, Chang NJ, Davis J, Dockery H, Jackson K, Legros EP, McElhany P, Soren M, Padilla-Gamiño JL (in revision). Genotype-by-environment effects on the performance of diploid and triploid Pacific oysters in commercial aquaculture. - respirometry, shell strength, titration, spec pH, tagging
+* Norrie CR et al. (in prep). Ploidy-dependent responses of Pacific oysters to multiple stressors. - respirometry, DNA extraction (Blood and Tissue, PowerSoil Pro), tagging
+* Norrie CR et al. (in prep). Ocean acidification effects on shell biofilm communities. - biofilm release, DNA extraction (PowerSoil Pro), titration, spec pH
 <!-- Add the field ploidy paper (respirometry, shell strength, titration, spec pH) once published -->
 
 # Other
