@@ -137,4 +137,4 @@ When you open a new bottle, add its batch to the CRAIGCULATOR app:
 1. Open the app and go to the **New titrant batch** tab.
 2. Enter the **batch number** and the **date opened**.
 3. Enter **C1–C4** from the certificate of analysis. The picture in the app shows where each value is on the certificate.
-4. Click **Add batch**. This writes to "JPGlab_titranant_info.csv" (make sure the file is not open in Excel). The app will refuse duplicate batch numbers or missing constants. You no longer need to edit the R code or the csv by hand.
+4. Click **Add batch**. This writes to "JPGlab_titranant_info.csv" (make sure the file is not open in Excel). The app will refuse duplicate batch numbers or missing constants. You no longer need to edit the R code or the csv by hand. But if you do want to you can open the CSV and input teh values.
