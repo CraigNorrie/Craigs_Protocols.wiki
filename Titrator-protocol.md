@@ -4,9 +4,9 @@ Protocol to use the Mettler Toledo T5 titrator in UW Padilla Gamino Lab
 ## Check reagents
 1. Check that tripour of water is full of DI water (from room 186, black hose to left of sink)
 2. Check the volume of HCl in the amber bottle. You will need at least 50mL to process a single sample (30mL for initial purging procedure and ~5mL for each subsequent sample).
-3. Swirl the HCL amber bottle to mix the acid with any droplets that may have condensed onto the glass.
-4. Check the hose in the HCL amber bottle to ensure it reaches the bottom of the bottle.
-5. Uncap the HCL bottle. Remember to re-cap it at the end of the day!! <Br>
+3. Swirl the HCl amber bottle to mix the acid with any droplets that may have condensed onto the glass.
+4. Check the hose in the HCl amber bottle to ensure it reaches the bottom of the bottle.
+5. Uncap the HCl bottle. Remember to re-cap it at the end of the day!! <Br>
 6. Create a folder with todays date in the alkalinity folder (_yyyymmdd_)
 
 _**IMPORTANT**_: If the volume of HCl is below the halfway mark, please submit a purchase request for more acid, as there is significant lead time for receiving new orders of HCl. When you open a new bottle, follow [Replacing titrant bottles](#replacing-titrant-bottles).
