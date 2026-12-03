@@ -71,32 +71,6 @@ _**IMPORTANT**_: If CRM is running low, please submit a purchase request for mor
 5. Run the whole script. Calculate CRM error as (measured CRM alkalinity - batch alkalinity)/batch alkalinity*100, using the batch alkalinity from the Dickson website.
 6. An error within ±2% is acceptable. Only perform a pH calibration if the error of either CRM is above 2%.
 
-## Perform calibration
-Only needed if the CRM error is above 2% (see above).
-1. Place an empty sample cup at position 0. 
-2. Place each buffer in cups and place the cups in positions 1 (pH 7.0), 2 (pH 4.0), and 3 (pH 10.0) of the sample changer. We need 40-60mLs and it can be very inexact. _**The order of the buffers is critical!**_
-3. On the LabX main page, click on analysis (bottom left of the screen) and method (top left of screen). Select the calibration method (pH Cal) and click on the green start button at the top of the screen.
-4. On the LABX main page, top left - click on the Work Bench to see the sample being measured - this is the same information as is shown on titrator touch screen. 
-5. When calibration is completed on the LABX mainscreen open the "DATA" tab and click on results<br>
-a. Check the variation in the pH buffers This should be less than 0.3, if it is greater than this repeat with new pH buffers.
-6. Click on "Result Sets" > "from the Last 24 hours" (also in the "DATA" tab).
-7. Double click the pH calibration results and select the Raw Data tab. Select Print Data Tab then Export To; choose PDF.<br>
-a. Save this file in the folder with todays date (yyyymmdd)
-8. Open the CRAIGCULATOR app and go to the **Perform calibration** tab. The date fills in as today; change it only if you are entering an older calibration.
-9. From the results details section of the calibration in LabX, enter the **zero point** and **slope** into the app.
-![image](https://github.com/CraigNorrie/Wiki/assets/42049924/a85e9d2f-11b7-4796-8fb3-fcb08815b4ef)
-10. Go to the "measured values" section in LabX and enter the mV (E) value and measured temperature for each pH buffer (4, 7 and 10) into the app. You might have to click on the arrow to the right to expand the section to choose each result.
-11. Check the plot and summary in the app - R² should be close to 1.
-12. Click **Save calibration**. This writes to "pHCalibration.csv" (make sure the file is not open in Excel) and is used automatically from the next TA run onward.
-
-### Manually adding a calibration
-Use this if the app is unavailable or you are processing with the R script.
-1. Close the app, then open "pHCalibration.csv" in the alkalinity_data folder.
-2. Add a new row at the bottom with the date of the calibration (_yyyymmdd_).
-3. From the results details section of the calibration in LabX, enter the slope and zero point in their columns.
-4. From the "measured values" section, enter the mV (E) value for each buffer in the pH4, pH7 and pH10 columns, and the measured temperature of each buffer in its column.
-5. Keep the existing column headers and order. The pH4, pH7 and pH10 mV values must all be filled in: rows missing any of these are skipped, and the previous complete calibration is used instead.
-6. Save and close the file.
 
 
 # Run water samples
@@ -125,6 +99,35 @@ d. Save the file. <br>
 2. Make sure that the correct repository is selected ("alkalinity_data")
 3. Add a comment describing what you did (usually "updated titration") and click the blue "commit to main" button
 4. Click on push origin at in the top grey bar
+
+# Perform calibration
+Only needed if the CRM error is above 2% (see above).
+1. Place an empty sample cup at position 0. 
+2. Place each buffer in cups and place the cups in positions 1 (pH 7.0), 2 (pH 4.0), and 3 (pH 10.0) of the sample changer. We need 40-60mLs and it can be very inexact. _**The order of the buffers is critical!**_
+3. On the LabX main page, click on analysis (bottom left of the screen) and method (top left of screen). Select the calibration method (pH Cal) and click on the green start button at the top of the screen.
+4. On the LABX main page, top left - click on the Work Bench to see the sample being measured - this is the same information as is shown on titrator touch screen. 
+5. When calibration is completed on the LABX mainscreen open the "DATA" tab and click on results<br>
+a. Check the variation in the pH buffers This should be less than 0.3, if it is greater than this repeat with new pH buffers.
+6. Click on "Result Sets" > "from the Last 24 hours" (also in the "DATA" tab).
+7. Double click the pH calibration results and select the Raw Data tab. Select Print Data Tab then Export To; choose PDF.<br>
+a. Save this file in the folder with todays date (yyyymmdd)
+8. Open the CRAIGCULATOR app and go to the **Perform calibration** tab. The date fills in as today; change it only if you are entering an older calibration.
+9. From the results details section of the calibration in LabX, enter the **zero point** and **slope** into the app.
+![image](https://github.com/CraigNorrie/Wiki/assets/42049924/a85e9d2f-11b7-4796-8fb3-fcb08815b4ef)
+10. Go to the "measured values" section in LabX and enter the mV (E) value and measured temperature for each pH buffer (4, 7 and 10) into the app. You might have to click on the arrow to the right to expand the section to choose each result.
+11. Check the plot and summary in the app - R² should be close to 1.
+12. Click **Save calibration**. This writes to "pHCalibration.csv" (make sure the file is not open in Excel) and is used automatically from the next TA run onward.
+
+## Manually adding a calibration
+Use this if the app is unavailable or you are processing with the R script.
+1. Close the app, then open "pHCalibration.csv" in the alkalinity_data folder.
+2. Add a new row at the bottom with the date of the calibration (_yyyymmdd_).
+3. From the results details section of the calibration in LabX, enter the slope and zero point in their columns.
+4. From the "measured values" section, enter the mV (E) value for each buffer in the pH4, pH7 and pH10 columns, and the measured temperature of each buffer in its column.
+5. Keep the existing column headers and order. The pH4, pH7 and pH10 mV values must all be filled in: rows missing any of these are skipped, and the previous complete calibration is used instead.
+6. Save and close the file.
+
+
 
 # pH Probe Storage Procedures
 •	Temporary (No longer than a week) - can stay in the Rondolino in pH 4.0 Buffer<Br>
