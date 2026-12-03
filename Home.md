@@ -1,7 +1,7 @@
 Protocols and methods for oyster physiology, carbonate chemistry and microbiome work. Maintained by Craig Norrie ([ORCID 0000-0003-0085-7314](https://orcid.org/0000-0003-0085-7314) | craigrnorrie@gmail.com).
 
 # Using these protocols
-These protocols are free to use and adapt. If you use them in published work, please cite the relevant publication below or link to this wiki.
+These protocols are free to use and adapt. If you use them in published work, please cite the relevant publication below.
 
 # Carbonate chemistry
 * [Titrator protocol (Mettler Toledo T5 + Rondolino)](https://github.com/CraigNorrie/Craigs_Protocols/wiki/Titrator-protocol) - total alkalinity, CRMs, calibration
