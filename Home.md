@@ -9,7 +9,7 @@ These protocols are free to use and adapt. If you use them in published work, pl
 * [pHyter handheld pH](https://github.com/CraigNorrie/Craigs_Protocols/wiki/pHyter-pH-propocol)
 
 # Physiology
-* [Calibrating Presens respirometer sensors](https://github.com/CraigNorrie/Craigs_Protocols/wiki/Calibrating-presens-respirometer-sensors) - do this at least weekly
+* [Calibrating Presens respirometer sensors](https://github.com/CraigNorrie/Craigs_Protocols/wiki/Calibrating-presens-respirometer-sensors)
 * [Respirometry using Presens and large chambers](https://github.com/CraigNorrie/Craigs_Protocols/wiki/Performing-respirometry-analysis-using-presens-and-large-chambers)
 * [Shell strength (Instron)](https://github.com/CraigNorrie/Craigs_Protocols/wiki/Shell-strength-analysis-protocol)
 * [Oyster tagging and measuring](https://github.com/CraigNorrie/Craigs_Protocols/wiki/Oyster-tagging)
