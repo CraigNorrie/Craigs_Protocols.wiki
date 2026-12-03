@@ -9,7 +9,7 @@ Protocol to use the Mettler Toledo T5 titrator in UW Padilla Gamino Lab
 5. Uncap the HCL bottle. Remember to re-cap it at the end of the day!! <Br>
 6. Create a folder with todays date in the alkalinity folder (_yyyymmdd_)
 
-_**IMPORTANT**_: Replacement HCl bottles are stored **[TODO: LOCATION]**. If the volume of HCl is below the halfway mark, please submit a purchase request for more acid, as there is significant lead time for receiving new orders of HCl. When you open a new bottle, follow [Replacing titrant bottles](#replacing-titrant-bottles).
+_**IMPORTANT**_: If the volume of HCl is below the halfway mark, please submit a purchase request for more acid, as there is significant lead time for receiving new orders of HCl. When you open a new bottle, follow [Replacing titrant bottles](#replacing-titrant-bottles).
 
 ## Start LabX Software, Titrator, and Rondolino
 1. Turn the titrator on (button on front of cube). <Br>
