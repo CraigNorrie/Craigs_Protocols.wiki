@@ -17,7 +17,7 @@ These protocols are free to use and adapt. If you use them in published work, pl
 # Molecular and microbiome
 * [DNA extraction - Qiagen DNeasy Blood and Tissue](https://github.com/CraigNorrie/Craigs_Protocols/wiki/Qiagen-DNeasy-Blood-and-Tissue-Kit-for-oyster-and-microbiome-DNA-isolation)
 * [DNA extraction - Qiagen PowerSoil Pro](https://github.com/CraigNorrie/Craigs_Protocols/wiki/Qiagen-Powersoil-pro-Mim_C-protocol)
-* [Biofilm release from shell for sequencing](https://github.com/CraigNorrie/Craigs_Protocols/wiki/Biofilm-release-from-plates-for-sequencing)
+* [Biofilm release from shell for DNA extraction](https://github.com/CraigNorrie/Craigs_Protocols/wiki/Biofilm-release-from-plates-for-sequencing)
 
 # Data templates
 * [Respirometry run log template (CSV)](https://github.com/CraigNorrie/Respiromerty_processing/blob/main/Resplog_Template_CSV.csv) - for use with the respirometry protocol and processing code
